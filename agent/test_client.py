@@ -2,7 +2,6 @@
 
 import asyncio
 import sys
-import logging
 from typing import Any
 from urllib.parse import urlparse
 from mcp.client.session import ClientSession
@@ -11,10 +10,7 @@ from mcp.types import TextContent
 from dotenv import load_dotenv
 import os
 import json
-
-# Configure logging
-logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
-logger = logging.getLogger(__name__)
+from logzero import logger
 
 load_dotenv()
 
@@ -123,9 +119,12 @@ async def main(server_url: str):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        print("Usage: uv run python agent/test_client.py <server_url>")
-        print("Example: uv run python agent/test_client.py http://localhost:8002/sse")
+    mcp_server_url = os.getenv("MCP_SERVER_URL")
+
+    if not mcp_server_url:
+        print("Error: MCP_SERVER_URL environment variable is not set.")
         sys.exit(1)
 
-    asyncio.run(main(sys.argv[1])) 
+    print(f"Using MCP server URL: {mcp_server_url}")
+
+    asyncio.run(main(mcp_server_url)) 

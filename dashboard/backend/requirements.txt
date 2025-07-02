@@ -1,4 +1,6 @@
+-e ../../agent
 fastapi
 fastapi[standard]
 uvicorn[standard]
 python-dotenv
+logzero

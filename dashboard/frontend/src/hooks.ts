@@ -4,12 +4,10 @@ import {
   type DealStageCount, 
   type RecentDeals, 
   type CRMDealData,
-  createDealStageCountSchema, 
-  createRecentDealsSchema,
-  createCRMDealDataSchema
 } from './schemas';
 
-const API_BASE_URL = 'http://localhost:8003';
+// load from API_BASE_URL from BACKEND_URL in .env
+const API_BASE_URL = import.meta.env.VITE_BACKEND_URL;
 
 interface FetchDataResponse<T> {
   data: T | null;
@@ -18,8 +16,8 @@ interface FetchDataResponse<T> {
   refetch: () => void;
 }
 
-// 제네릭 데이터 페처
-function useDataFetcher<T>(instruction: string, outputSchema: object): FetchDataResponse<T> {
+// The generic data fetcher now only needs the instruction.
+function useDataFetcher<T>(instruction: string): FetchDataResponse<T> {
   const [data, setData] = useState<T | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<Error | null>(null);
@@ -28,10 +26,11 @@ function useDataFetcher<T>(instruction: string, outputSchema: object): FetchData
     setLoading(true);
     setError(null);
     try {
+      // The request body now only contains the instruction.
       const response = await axios.post(`${API_BASE_URL}/api/query`, {
         instruction,
-        output_schema: outputSchema,
       });
+      // The backend now returns a JSON object directly.
       setData(response.data);
     } catch (err) {
       setError(err instanceof Error ? err : new Error('An unknown error occurred'));
@@ -43,36 +42,32 @@ function useDataFetcher<T>(instruction: string, outputSchema: object): FetchData
 
   useEffect(() => {
     fetchData();
-  }, [instruction, JSON.stringify(outputSchema)]);
+  }, [instruction]);
 
   return { data, loading, error, refetch: fetchData };
 }
 
-// 특화된 훅들 - 스키마와 인스트럭션이 미리 정의됨
 export function useDealStageCount(): FetchDataResponse<DealStageCount> {
   return useDataFetcher<DealStageCount>(
-    "Count the number of deals in each stage. Give me a list of objects, each with 'stage' and 'count'.",
-    createDealStageCountSchema()
+    "Count the number of deals in each stage. Your final answer MUST be a single, valid JSON object of the form: { \"stages\": [{\"stage\": string, \"count\": number}] }"
   );
 }
 
 export function useRecentDeals(): FetchDataResponse<RecentDeals> {
   return useDataFetcher<RecentDeals>(
-    "List the 5 most recent deals, showing deal_id, customer_name, and stage. Order by creation date if available, otherwise just give me any 5.",
-    createRecentDealsSchema()
+    "List the 5 most recent deals. Your final answer MUST be a single, valid JSON object of the form: { \"deals\": [{\"deal_id\": string, \"customer_name\": string, \"stage\": string}] }"
   );
 }
 
 export function useAllDeals(): FetchDataResponse<CRMDealData> {
   return useDataFetcher<CRMDealData>(
-    "Show me all deals, including the customer's name, the deal's owner, the current stage, and the calculated value of the deal. The final output must only contain the list of deals.",
-    createCRMDealDataSchema()
+    "Show me all deals. Your final answer MUST be a single, valid JSON object of the form: { \"deals\": [{\"deal_id\": string, \"customer_name\": string, \"owner_name\": string, \"stage\": string, \"deal_value\": number}] }"
   );
 }
 
-// 커스텀 쿼리를 위한 훅
-export function useCustomQuery<T>(instruction: string, schema: object): FetchDataResponse<T> {
-  return useDataFetcher<T>(instruction, schema);
+// The custom query hook now also only takes an instruction.
+export function useCustomQuery<T>(instruction: string): FetchDataResponse<T> {
+  return useDataFetcher<T>(instruction);
 }
 
 export { useDataFetcher }; 

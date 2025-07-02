@@ -16,7 +16,12 @@ dependencies = [
     "httpx",
     "pydantic",
     "mcp[cli]",
-    "openai"
+    "openai",
+    "langchain",
+    "langchain-core",
+    "langchain-openai",
+    "langgraph",
+    "langchain_mcp_adapters"
 ]
 
 [project.optional-dependencies]
@@ -26,9 +31,8 @@ dev = [
     "flake8"
 ]
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["agent*"]
+[tool.setuptools]
+packages = ["agent"]
 
 [tool.setuptools.package-dir]
-"" = "." 
+"agent" = "." 

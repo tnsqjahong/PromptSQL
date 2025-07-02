@@ -168,7 +168,7 @@ function App() {
             }}>
               <span style={{ color: 'white', fontSize: '20px', fontWeight: 'bold' }}>📊</span>
             </div>
-            <div>
+      <div>
               <h1 style={{ fontSize: '20px', fontWeight: 'bold', color: '#111827', margin: 0 }}>
                 Sales Analytics
               </h1>

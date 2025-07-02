@@ -3,20 +3,21 @@ This module provides a simplified client for interacting with the Hebbian Data A
 """
 import asyncio
 import json
-import logging
 import time
 import hashlib
+import re
 from typing import Any, Dict, List, Optional, Tuple
+import os
+
+from dotenv import load_dotenv
+from logzero import logger
 
 from mcp.client.session import ClientSession
 from mcp.client.sse import sse_client
 from mcp.types import TextContent
 
-# Configure logging
-logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
-logger = logging.getLogger(__name__)
+load_dotenv()
 
-# 간단한 instruction → result 캐싱 (30분 TTL)
 _cache: Dict[str, Tuple[Any, float]] = {}
 _cache_stats = {"hits": 0, "misses": 0, "sets": 0}
 
@@ -24,18 +25,14 @@ class AgentClientError(Exception):
     """Custom exception for the agent client."""
     pass
 
-def _generate_cache_key(instruction: str, db_uri: str, output_schema: Dict[str, Any]) -> str:
-    """캐시 키 생성 (instruction + DB + schema 조합)"""
-    # instruction 정규화 (공백, 대소문자 통일)
+def _generate_cache_key(instruction: str, db_uri: str) -> str:
     normalized_instruction = " ".join(instruction.lower().strip().split())
     uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]
-    schema_str = json.dumps(output_schema, sort_keys=True) if output_schema else "none"
-    full_string = f"{normalized_instruction}:{uri_hash}:{schema_str}"
+    full_string = f"{normalized_instruction}:{uri_hash}"
     return hashlib.md5(full_string.encode()).hexdigest()
 
-def _get_from_cache(instruction: str, db_uri: str, output_schema: Dict[str, Any], ttl: int = 1800) -> Optional[Any]:
-    """캐시에서 데이터 조회"""
-    key = _generate_cache_key(instruction, db_uri, output_schema)
+def _get_from_cache(instruction: str, db_uri: str, ttl: int = 1800) -> Optional[Any]:
+    key = _generate_cache_key(instruction, db_uri)
     
     if key in _cache:
         data, expires_at = _cache[key]
@@ -50,9 +47,8 @@ def _get_from_cache(instruction: str, db_uri: str, output_schema: Dict[str, Any]
     logger.debug(f"Cache MISS for instruction: {instruction[:50]}...")
     return None
 
-def _set_cache(instruction: str, db_uri: str, output_schema: Dict[str, Any], data: Any, ttl: int = 1800) -> None:
-    """캐시에 데이터 저장 (기본 30분 TTL)"""
-    key = _generate_cache_key(instruction, db_uri, output_schema)
+def _set_cache(instruction: str, db_uri: str, data: Any, ttl: int = 1800) -> None:
+    key = _generate_cache_key(instruction, db_uri)
     expires_at = time.time() + ttl
     _cache[key] = (data, expires_at)
     _cache_stats["sets"] += 1
@@ -61,8 +57,7 @@ def _set_cache(instruction: str, db_uri: str, output_schema: Dict[str, Any], dat
 async def fetch_db(
     instruction: str,
     db_uri: str,
-    output_schema: Dict[str, Any],
-    agent_server_url: str = "http://127.0.0.1:8002/sse",
+    agent_server_url: str = os.getenv("MCP_SERVER_URL"),
 ) -> Dict | List:
     """
     Connects to the Hebbian Data Agent, sends a natural language instruction,
@@ -74,7 +69,6 @@ async def fetch_db(
     Args:
         instruction: The natural language instruction for what data to fetch.
         db_uri: The connection URI for the PostgreSQL database.
-        output_schema: A JSON Schema that defines the desired output format.
         agent_server_url: The URL of the Hebbian Data Agent MCP/SSE server.
 
     Returns:
@@ -84,7 +78,7 @@ async def fetch_db(
         AgentClientError: If there's an issue with connecting to the agent,
                           calling the tool, or parsing the response.
     """
-    cached_result = _get_from_cache(instruction, db_uri, output_schema, ttl=1800)
+    cached_result = _get_from_cache(instruction, db_uri, ttl=1800)
     if cached_result is not None:
         logger.info("Returning cached result")
         return cached_result
@@ -94,7 +88,6 @@ async def fetch_db(
     tool_args = {
         "instruction": instruction,
         "db_uri": db_uri,
-        "output_schema": output_schema,
     }
 
     try:
@@ -112,16 +105,23 @@ async def fetch_db(
 
                 response_text = result.content[0].text
                 
-                # The response should be a JSON string, try to parse it
+                # --- Robust JSON Extraction ---
+                # The agent might return conversational text around the JSON.
+                # We use a regex to find the actual JSON block.
+                json_match = re.search(r"\{.*\}|\[.*\]", response_text, re.DOTALL)
+                
+                if not json_match:
+                    logger.error(f"Agent did not return a valid JSON object in its response: {response_text}")
+                    raise AgentClientError(f"Could not find a JSON object in the agent's response.")
+
+                json_string = json_match.group()
+                
                 try:
-                    parsed_json = json.loads(response_text)
-                    
-                    # 성공한 결과를 캐시에 저장 (30분 TTL)
-                    _set_cache(instruction, db_uri, output_schema, parsed_json, ttl=1800)
-                    
+                    parsed_json = json.loads(json_string)
+                    _set_cache(instruction, db_uri, parsed_json, ttl=1800)
                     return parsed_json
                 except json.JSONDecodeError as e:
-                    logger.error(f"Failed to parse JSON response from agent: {response_text}")
+                    logger.error(f"Agent returned malformed JSON after extraction: {json_string}")
                     raise AgentClientError(f"Agent returned invalid JSON: {e}") from e
 
     except asyncio.TimeoutError as e:
@@ -151,7 +151,7 @@ def clear_cache(db_uri: Optional[str] = None) -> None:
     
     if db_uri:
         uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]
-        keys_to_delete = [key for key in _cache.keys() if f":{uri_hash}:" in _generate_cache_key("", db_uri, {})]
+        keys_to_delete = [key for key in _cache.keys() if f":{uri_hash}" in key]
         for key in keys_to_delete:
             if key in _cache:
                 del _cache[key]

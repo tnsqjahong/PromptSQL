@@ -41,14 +41,12 @@ class HebbianCache:
         }
     
     def _generate_key(self, instruction: str, db_uri: str, schema: Optional[Dict] = None) -> str:
-        """캐시 키 생성"""
         uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]
         schema_str = json.dumps(schema, sort_keys=True) if schema else ""
         full_string = f"{instruction}:{uri_hash}:{schema_str}"
         return hashlib.md5(full_string.encode()).hexdigest()
     
     def get(self, instruction: str, db_uri: str, schema: Optional[Dict] = None) -> Optional[Any]:
-        """캐시에서 데이터 조회"""
         key = self._generate_key(instruction, db_uri, schema)
         
         if key in self.cache:

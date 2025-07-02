@@ -96,31 +96,11 @@ export const RecentDealsTable = () => {
     );
 };
 
-// 새로운 차트를 추가하는 것이 이제 매우 간단합니다!
-
-// 예시 1: 월별 매출 차트
 export const MonthlySalesChart = () => {
   const { data, loading, error } = useCustomQuery<{
     months: Array<{ month: string; sales: number }>
   }>(
-    "Show me monthly sales totals for the last 6 months",
-    {
-      type: "object",
-      properties: {
-        months: {
-          type: "array",
-          items: {
-            type: "object",
-            properties: {
-              month: { type: "string" },
-              sales: { type: "number" }
-            },
-            required: ["month", "sales"]
-          }
-        }
-      },
-      required: ["months"]
-    }
+    "Show me monthly sales totals for the last 6 months. Your final answer MUST be a single, valid JSON object of the form: { \"months\": [{\"month\": string, \"sales\": number}] }"
   );
 
   if (loading) return <div>Loading monthly sales...</div>;
@@ -138,30 +118,11 @@ export const MonthlySalesChart = () => {
   );
 };
 
-// 예시 2: 탑 세일즈 담당자
 export const TopSalesReps = () => {
   const { data, loading, error } = useCustomQuery<{
     reps: Array<{ name: string; deals_count: number; total_value: number }>
   }>(
-    "Show me top 5 sales representatives by number of deals closed",
-    {
-      type: "object",
-      properties: {
-        reps: {
-          type: "array",
-          items: {
-            type: "object",
-            properties: {
-              name: { type: "string" },
-              deals_count: { type: "number" },
-              total_value: { type: "number" }
-            },
-            required: ["name", "deals_count", "total_value"]
-          }
-        }
-      },
-      required: ["reps"]
-    }
+    "Show me top 5 sales representatives by number of deals closed. Your final answer MUST be a single, valid JSON object of the form: { \"reps\": [{\"name\": string, \"deals_count\": number, \"total_value\": number}] }"
   );
 
   if (loading) return <div>Loading top sales reps...</div>;
@@ -180,3 +141,4 @@ export const TopSalesReps = () => {
     </div>
   );
 };
+ 

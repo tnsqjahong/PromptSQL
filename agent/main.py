@@ -6,6 +6,7 @@ import signal
 from typing import Any
 import argparse
 from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
+import re
 
 import mcp.types as types
 from dotenv import load_dotenv
@@ -52,11 +53,7 @@ async def fetch_db(
     instruction: str = Field(
         description="The natural language instruction for what data to fetch. For example: 'list all schemas' or 'find the top 5 largest tables'."
     ),
-    db_uri: str = Field(description="The connection URI for the PostgreSQL database."),
-    output_schema: dict | None = Field(
-        default=None,
-        description="A JSON Schema that defines the desired output format. The agent will structure its final answer to conform to this schema. This is useful for returning structured data to a front-end application, such as providing a list of orders for a dashboard."
-    )
+    db_uri: str = Field(description="The connection URI for the PostgreSQL database.")
 ) -> list[types.TextContent]:
     """
     This tool orchestrates the process of:
@@ -128,48 +125,36 @@ async def fetch_db(
                 logger.info(f"Final raw answer: {final_raw_answer}")
                 
                 # --- New Output Formatting Step ---
-                if output_schema:
-                    logger.info("Output schema provided. Formatting final answer...")
-                    try:
-                        # Use the .with_structured_output() method, which can handle a JSON schema dict directly.
-                        # This is the modern way to get structured output from LangChain models.
-                        structured_llm = llm.with_structured_output(output_schema)
+                # The agent's primary prompt should now instruct it to *always* return JSON.
+                # This formatting step is a fallback or final cleanup, attempting to parse the
+                # JSON from the raw text, which might contain conversational filler.
+                try:
+                    # Attempt to find and parse a JSON object from the model's output.
+                    # This handles cases where the model might still include text like "Here is the JSON:"
+                    json_match = re.search(r"\{.*\}", final_raw_answer, re.DOTALL)
+                    if json_match:
+                        final_answer = json.loads(json_match.group())
+                        logger.info("Successfully parsed JSON from the agent's raw answer.")
+                    else:
+                        # If no JSON object is found, something went wrong.
+                        # Return the raw answer with a warning.
+                        logger.warning("Could not find a JSON object in the agent's final answer.")
+                        final_answer = final_raw_answer
 
-                        # Create a prompt that asks the model to format the data.
-                        # The model linked with .with_structured_output will handle the formatting instructions automatically.
-                        formatting_prompt = ChatPromptTemplate.from_messages([
-                            ("system", (
-                                "You are an expert data extraction and formatting tool. Your task is to extract structured data from a given text and format it according to a specified JSON schema.\n"
-                                "- The input text may contain conversational filler, explanations, or apologies. You MUST ignore all of this.\n"
-                                "- Extract ONLY the data that fits the schema.\n"
-                                "- If the required data is not present in the text, return an empty structure (e.g., an empty list for an array field), but still conform to the schema.\n"
-                                "- Do not add any commentary, explanations, or any text outside of the final JSON object."
-                            )),
-                            ("human", "Extract and restructure the data from the following text: \n\n```{text_to_format}```")
-                        ])
-
-                        # Create and run the formatting chain
-                        formatting_chain = formatting_prompt | structured_llm
-                        
-                        formatted_result = await formatting_chain.ainvoke({
-                            "text_to_format": final_raw_answer
-                        })
-                        
-                        # The result is a dict, convert to a JSON string for the response
-                        final_answer = json.dumps(formatted_result)
-                        logger.info("Successfully formatted the final answer.")
-
-                    except Exception as e:
-                        logger.error(f"Failed to format the output using the provided schema: {e}", exc_info=True)
-                        # Fallback to returning the raw answer with an error message
-                        final_answer = f"Error during formatting: {e}\n\nRaw Answer:\n{final_raw_answer}"
-                else:
-                    # No schema provided, use the raw answer
+                except json.JSONDecodeError as e:
+                    logger.error(f"Failed to parse JSON from final answer: {e}. Returning raw text.", exc_info=True)
+                    # If parsing fails, return the raw answer so the user can see what went wrong.
                     final_answer = final_raw_answer
                 
                 logger.info("Agent execution finished. Returning final answer.")
 
-                return format_text_response(final_answer)
+                # Ensure the final output is a valid JSON string for the client.
+                if isinstance(final_answer, (dict, list)):
+                    # If we successfully parsed JSON, dump it back to a valid JSON string.
+                    return format_text_response(json.dumps(final_answer))
+                else:
+                    # If it's still a raw string (error or no JSON found), return as is.
+                    return format_text_response(final_answer)
 
     except FileNotFoundError:
         return format_error_response("Error: 'uv' command not found. Is it installed and in your PATH?")
