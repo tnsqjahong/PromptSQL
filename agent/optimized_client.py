@@ -215,7 +215,7 @@ Only return valid JSON, no explanations."""
                                 output_schema: Optional[Dict[str, Any]] = None) -> str:
         """기존의 full agent 방식 (폴백용)"""
         # 여기에 기존 agent 로직을 넣거나 agent/client.py의 fetch_db 호출
-        from agent.client import fetch_db
+        from promptsql.client import fetch_db
         return await fetch_db(instruction, db_uri, output_schema)
     
     async def fetch_optimized(self, instruction: str, db_uri: str, 

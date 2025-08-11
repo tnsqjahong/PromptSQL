@@ -29,7 +29,7 @@ logger = logging.getLogger(__name__)
 load_dotenv()
 
 # Initialize FastMCP for our new agent server
-mcp = FastMCP("hebbian-data-agent")
+mcp = FastMCP("promptsql")
 
 # Global shutdown flag
 shutdown_in_progress = False
@@ -182,7 +182,7 @@ async def shutdown(sig=None):
 
 async def main():
     """Server entrypoint."""
-    parser = argparse.ArgumentParser(description="Hebbian Data Agent MCP Server")
+    parser = argparse.ArgumentParser(description="PromptSQL MCP Server")
     parser.add_argument(
         "--transport",
         type=str,
@@ -212,10 +212,10 @@ async def main():
             loop.add_signal_handler(sig, lambda s=sig: asyncio.create_task(shutdown(s)))
 
     if args.transport == "stdio":
-        logger.info("Starting Hebbian Data Agent MCP Server via stdio...")
+        logger.info("Starting PromptSQL MCP Server via stdio...")
         await mcp.run_stdio_async(shutdown_handler=shutdown)
     else: # sse
-        logger.info(f"Starting Hebbian Data Agent MCP Server on http://{args.host}:{args.port} ...")
+        logger.info(f"Starting PromptSQL MCP Server on http://{args.host}:{args.port} ...")
         mcp.settings.host = args.host
         mcp.settings.port = args.port
         await mcp.run_sse_async()

@@ -1,6 +1,6 @@
-# Hebbian Data Agent
+# PromptSQL
 
-The Hebbian Data Agent is a Python library designed to interact with databases using natural language instructions. The agent translates natural language input into SQL queries, executes them against a database, and returns the results in a structured JSON format. It helps you rapidly build data-driven applications without needing to write complex SQL or define rigid API endpoints.
+PromptSQL is a Python library designed to interact with databases using natural language instructions. The agent translates natural language input into SQL queries, executes them against a database, and returns the results in a structured JSON format. It helps you rapidly build data-driven applications without needing to write complex SQL or define rigid API endpoints.
 
 ## Key Features
 
@@ -11,7 +11,7 @@ The Hebbian Data Agent is a Python library designed to interact with databases u
 
 ## How It Works
 
-The Hebbian Data Agent leverages a Large Language Model (LLM) to understand user intent and the database schema.
+PromptSQL leverages a Large Language Model (LLM) to understand user intent and the database schema.
 
 1.  **Instruction**: A developer provides an instruction in natural language (e.g., "Show me the number of users who signed up in the last 7 days, grouped by day.").
 2.  **Schema Analysis**: The agent analyzes the database schema to understand the available tables, columns, and relationships.
@@ -28,37 +28,29 @@ The Hebbian Data Agent leverages a Large Language Model (LLM) to understand user
 ### Installation
 
 ```bash
-uv pip install hebbian-agent
+uv pip install promptsql
 ```
 
 ### Basic Usage
 
-Here is a simple example of how to use the Hebbian Data Agent.
+Here is a simple example of how to use PromptSQL.
 
 ```python
 import os
-from hebbian_agent import HebbianAgent
+from promptsql import PromptSQLAgent
 
 # Set up the database connection information
 # It is recommended to load the URI from a secure source like environment variables.
 db_uri = os.environ.get("DATABASE_URL", "postgresql://user:password@host:port/dbname")
 
-# Create a HebbianAgent instance
-agent = HebbianAgent(db_uri=db_uri)
+# Create an agent instance
+agent = PromptSQLAgent()
 
 # Define the query in natural language
 instruction = "Show me the 5 most recent deals and their respective stages."
 
 # Execute the query through the agent
-json_result = agent.query(instruction=instruction)
+json_result = await agent.query(instruction=instruction, db_uri=db_uri)
 
-# Print the result
 print(json_result)
-# {
-#   "deals": [
-#     {"name": "Deal A", "stage": "Prospecting"},
-#     {"name": "Deal B", "stage": "Negotiation"},
-#     ...
-#   ]
-# }
 ```

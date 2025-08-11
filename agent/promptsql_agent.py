@@ -1,10 +1,10 @@
 """
-Hebbian Data Agent - Intelligent Database Query Library
+PromptSQL - Intelligent Database Query Library
 
 사용법:
-from hebbian_agent import HebbianAgent
+from promptsql import PromptSQLAgent
 
-agent = HebbianAgent()
+agent = PromptSQLAgent()
 result = await agent.query("Show me all deals by stage", db_uri="postgresql://...")
 """
 
@@ -27,7 +27,7 @@ from dotenv import load_dotenv
 load_dotenv()
 logger = logging.getLogger(__name__)
 
-class HebbianCache:
+class PromptSQLCache:
     """내장 캐싱 시스템"""
     
     def __init__(self, default_ttl: int = 300):
@@ -179,8 +179,8 @@ class QueryOptimizer:
             return sql_result
 
 
-class HebbianAgent:
-    """메인 Hebbian Data Agent 클래스"""
+class PromptSQLAgent:
+    """메인 PromptSQL 에이전트 클래스"""
     
     def __init__(self, cache_ttl: int = 300, enable_optimization: bool = True):
         """
@@ -188,7 +188,7 @@ class HebbianAgent:
             cache_ttl: 캐시 TTL (초, 기본 5분)
             enable_optimization: 쿼리 최적화 활성화 여부
         """
-        self.cache = HebbianCache(cache_ttl)
+        self.cache = PromptSQLCache(cache_ttl)
         self.optimizer = QueryOptimizer() if enable_optimization else None
         self.openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"))
         
@@ -243,7 +243,7 @@ class HebbianAgent:
     async def _execute_full_agent(self, instruction: str, db_uri: str, output_schema: Optional[Dict] = None) -> Any:
         """풀 에이전트 실행 (기존 방식)"""
         # 기존 agent/client.py의 fetch_db 로직을 여기에 통합
-        from agent.client import fetch_db
+        from promptsql.client import fetch_db
         result = await fetch_db(instruction, db_uri, output_schema)
         return result
     
@@ -332,16 +332,20 @@ class HebbianAgent:
 # 편의 함수들
 async def query(instruction: str, db_uri: str, output_schema: Optional[Dict] = None) -> Any:
     """간단한 쿼리를 위한 편의 함수"""
-    agent = HebbianAgent()
+    agent = PromptSQLAgent()
     return await agent.query(instruction, db_uri, output_schema)
 
 
 # 전역 에이전트 인스턴스 (선택사항)
 _global_agent = None
 
-def get_global_agent() -> HebbianAgent:
+def get_global_agent() -> PromptSQLAgent:
     """글로벌 에이전트 인스턴스 반환"""
     global _global_agent
     if _global_agent is None:
-        _global_agent = HebbianAgent()
-    return _global_agent 
+        _global_agent = PromptSQLAgent()
+    return _global_agent
+
+# Backward compatibility: keep Hebbian names as aliases
+HebbianCache = PromptSQLCache
+HebbianAgent = PromptSQLAgent

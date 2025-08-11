@@ -1,4 +1,4 @@
-# Hebbian Data Agent Demo
+# PromptSQL Demo
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
 
@@ -6,7 +6,7 @@
 
 This repository contains two applications:
 - **`dashboard_before`**: A standard web application built with a traditional REST API. Each feature requires a dedicated backend endpoint and frontend data-fetching logic.
-- **`dashboard`**: An identical-looking application powered by the **Hebbian Data Agent**. It uses a single, universal backend endpoint that interprets natural language queries to fetch data, dramatically simplifying the codebase.
+- **`dashboard`**: An identical-looking application powered by **PromptSQL**. It uses a single, universal backend endpoint that interprets natural language queries to fetch data, dramatically simplifying the codebase.
 
 ---
 
@@ -44,7 +44,7 @@ export function useDealStageCount(): FetchDataResponse<DealStageCount> {
 }
 ```
 
-### **Hebbian Agent Approach (`dashboard`)**
+### **PromptSQL Approach (`dashboard`)**
 
 To add a new chart, a developer simply:
 1.  **Frontend**: Write a new natural language instruction for a reusable hook.
@@ -83,9 +83,9 @@ The backend code never needs to change.
 
 ```mermaid
 graph TD
-    subgraph "Hebbian-Powered Dashboard"
+    subgraph "PromptSQL-Powered Dashboard"
         A[React Frontend] -->|1. Natural Language Instruction| B(FastAPI Backend);
-        B -->|2. Forward Instruction| C{Hebbian Data Agent};
+        B -->|2. Forward Instruction| C{PromptSQL Agent};
         C -->|3. Generate & Execute SQL| D[(PostgreSQL DB)];
         D -->|4. Raw Data| C;
         C -->|5. Formatted JSON| B;
@@ -143,7 +143,7 @@ Follow these steps to run the demo application on your local machine.
 
 You will need to run the backend and frontend servers in separate terminal windows.
 
-- **Run the Hebbian agent:**
+- **Run PromptSQL agent:**
   ```bash
   uv run agent/main.py --host 127.0.0.1 --port 8000
   ```

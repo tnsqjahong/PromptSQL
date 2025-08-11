@@ -1,5 +1,5 @@
 """
-This module provides a simplified client for interacting with the Hebbian Data Agent.
+This module provides a simplified client for interacting with the PromptSQL Agent.
 """
 import asyncio
 import json
@@ -60,7 +60,7 @@ async def fetch_db(
     agent_server_url: str = os.getenv("MCP_SERVER_URL"),
 ) -> Dict | List:
     """
-    Connects to the Hebbian Data Agent, sends a natural language instruction,
+    Connects to the PromptSQL Agent, sends a natural language instruction,
     and retrieves structured data from a database.
     
     Uses simple but effective instruction-based caching to improve performance 
@@ -69,7 +69,7 @@ async def fetch_db(
     Args:
         instruction: The natural language instruction for what data to fetch.
         db_uri: The connection URI for the PostgreSQL database.
-        agent_server_url: The URL of the Hebbian Data Agent MCP/SSE server.
+        agent_server_url: The URL of the PromptSQL MCP/SSE server.
 
     Returns:
         The structured data as a Python dictionary or list.

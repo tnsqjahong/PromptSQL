@@ -1,4 +1,4 @@
--e ../../agent
+-e ../../agent  # installs promptsql package in editable mode
 fastapi
 fastapi[standard]
 uvicorn[standard]

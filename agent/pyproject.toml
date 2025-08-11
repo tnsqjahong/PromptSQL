@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hebbian-agent"
+name = "promptsql"
 version = "0.1.0"
-description = "Hebbian Data Agent - Natural language to database queries"
+description = "PromptSQL - Natural language to database queries"
 authors = [{name = "Your Name", email = "your.email@example.com"}]
 license = {text = "MIT"}
 readme = "README.md"
@@ -32,7 +32,7 @@ dev = [
 ]
 
 [tool.setuptools]
-packages = ["agent"]
+packages = ["promptsql"]
 
 [tool.setuptools.package-dir]
-"agent" = "." 
+"promptsql" = "."

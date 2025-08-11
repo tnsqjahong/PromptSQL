@@ -6,8 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Dict, Any, Optional
 
-# Clean import now that agent is installed as a package
-from agent.client import fetch_db, AgentClientError
+# Import from installed PromptSQL package
+from promptsql.client import fetch_db, AgentClientError
 
 # Load environment variables
 load_dotenv()
