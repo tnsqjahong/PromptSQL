@@ -15,13 +15,7 @@ import os
 import time
 import hashlib
 from typing import Any, Dict, List, Optional, Union
-from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
-from datetime import datetime, timedelta
 
-import mcp.types as types
-from mcp.client.session import ClientSession
-from mcp.client.stdio import StdioServerParameters, stdio_client
-from openai import AsyncOpenAI
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -90,107 +84,19 @@ class PromptSQLCache:
             **self.stats
         }
 
-
-class QueryOptimizer:
-    """쿼리 최적화 엔진"""
-    
-    def __init__(self):
-        self.openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-        
-        # 일반적인 CRM/비즈니스 쿼리 패턴들
-        self.optimized_patterns = {
-            "deals_by_stage": {
-                "keywords": ["deals", "stage", "count"],
-                "sql": "SELECT stage as stage, COUNT(*) as count FROM deals GROUP BY stage ORDER BY count DESC"
-            },
-            "recent_deals": {
-                "keywords": ["deals", "recent", "latest", "last"],
-                "sql": "SELECT deal_id, customer_name, stage FROM deals ORDER BY created_at DESC LIMIT 5"
-            },
-            "top_sales_reps": {
-                "keywords": ["sales", "representative", "rep", "top"],
-                "sql": """SELECT owner_name as name, COUNT(*) as deals_count, SUM(deal_value) as total_value
-                         FROM deals WHERE stage = 'closed_won' GROUP BY owner_name 
-                         ORDER BY deals_count DESC LIMIT 5"""
-            },
-            "monthly_sales": {
-                "keywords": ["monthly", "sales", "month"],
-                "sql": """SELECT DATE_TRUNC('month', created_at) as month, SUM(deal_value) as sales
-                         FROM deals WHERE stage = 'closed_won' 
-                         GROUP BY DATE_TRUNC('month', created_at) 
-                         ORDER BY month DESC LIMIT 6"""
-            }
-        }
-    
-    def analyze_query(self, instruction: str) -> Dict[str, Any]:
-        """쿼리 분석 및 최적화 여부 결정"""
-        instruction_lower = instruction.lower()
-        
-        # 패턴 매칭으로 최적화 가능한 쿼리 찾기
-        for pattern_name, pattern_info in self.optimized_patterns.items():
-            if all(keyword in instruction_lower for keyword in pattern_info["keywords"]):
-                return {
-                    "optimizable": True,
-                    "pattern": pattern_name,
-                    "sql": pattern_info["sql"],
-                    "confidence": 0.9
-                }
-        
-        # 기타 간단한 SELECT 쿼리들
-        if any(keyword in instruction_lower for keyword in ["count", "list", "show", "get", "find"]):
-            return {
-                "optimizable": False,
-                "reason": "requires_agent",
-                "confidence": 0.7
-            }
-        
-        return {
-            "optimizable": False,
-            "reason": "complex_query",
-            "confidence": 0.5
-        }
-    
-    async def format_sql_result(self, sql_result: str, output_schema: Optional[Dict] = None) -> Union[str, Dict]:
-        if not output_schema:
-            return sql_result
-        
-        try:
-            response = await self.openai_client.chat.completions.create(
-                model="gpt-4o-mini",
-                messages=[
-                    {
-                        "role": "system",
-                        "content": f"Convert SQL result to JSON matching this schema: {json.dumps(output_schema)}. Return only valid JSON, no explanations."
-                    },
-                    {
-                        "role": "user",
-                        "content": f"SQL Result:\n{sql_result}"
-                    }
-                ],
-                temperature=0,
-                max_tokens=1000
-            )
-            
-            result_text = response.choices[0].message.content
-            return json.loads(result_text)
-            
-        except Exception as e:
-            logger.error(f"Failed to format SQL result: {e}")
-            return sql_result
+ 
 
 
 class PromptSQLAgent:
-    """메인 PromptSQL 에이전트 클래스"""
+    """메인 PromptSQL 에이전트 클래스 (고정 SQL 최적화 제거, 캐싱만 유지)"""
     
-    def __init__(self, cache_ttl: int = 300, enable_optimization: bool = True):
+    def __init__(self, cache_ttl: int = 300):
         """
         Args:
             cache_ttl: 캐시 TTL (초, 기본 5분)
             enable_optimization: 쿼리 최적화 활성화 여부
         """
         self.cache = PromptSQLCache(cache_ttl)
-        self.optimizer = QueryOptimizer() if enable_optimization else None
-        self.openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"))
         
         # 통계
         self.stats = {
@@ -200,49 +106,12 @@ class PromptSQLAgent:
             "avg_response_time": 0
         }
     
-    def _get_safe_database_uri(self, db_uri: str) -> str:
-        """데이터베이스 URI 최적화"""
-        try:
-            parsed_uri = urlparse(db_uri)
-            query_params = parse_qs(parsed_uri.query)
-            query_params['options'] = query_params.get('options', []) + ['-c search_path=public']
-            new_query = urlencode(query_params, doseq=True)
-            
-            return urlunparse(
-                (parsed_uri.scheme, parsed_uri.netloc, parsed_uri.path, 
-                 parsed_uri.params, new_query, parsed_uri.fragment)
-            )
-        except Exception as e:
-            logger.error(f"Failed to modify db_uri: {e}")
-            return db_uri
+    # 데이터베이스 URI 가공 및 직접 SQL 실행 같은 고정 경로는 제거 (AI 주도 원칙)
     
-    async def _execute_optimized_sql(self, db_uri: str, sql: str, output_schema: Optional[Dict] = None) -> Any:
-        """최적화된 SQL 직접 실행"""
-        server_params = StdioServerParameters(
-            command="uv",
-            args=[
-                "run",
-                "postgres-mcp",
-                "--access-mode=unrestricted",
-                self._get_safe_database_uri(db_uri),
-            ],
-            cwd="postgres-mcp",
-        )
-        
-        async with stdio_client(server_params) as (read, write):
-            async with ClientSession(read, write) as session:
-                await session.initialize()
-                result = await session.call_tool("execute_sql", {"query": sql})
-                raw_result = result.content[0].text
-                
-                if self.optimizer and output_schema:
-                    return await self.optimizer.format_sql_result(raw_result, output_schema)
-                
-                return raw_result
+    # 고정 SQL 실행 경로 제거
     
     async def _execute_full_agent(self, instruction: str, db_uri: str, output_schema: Optional[Dict] = None) -> Any:
-        """풀 에이전트 실행 (기존 방식)"""
-        # 기존 agent/client.py의 fetch_db 로직을 여기에 통합
+        """항상 풀 에이전트 경로 사용 (AI 주도)"""
         from promptsql.client import fetch_db
         result = await fetch_db(instruction, db_uri, output_schema)
         return result
@@ -273,19 +142,8 @@ class PromptSQLAgent:
                 return cached_result
         
         try:
-            # 2. 쿼리 최적화 분석
-            if self.optimizer:
-                analysis = self.optimizer.analyze_query(instruction)
-                
-                if analysis["optimizable"]:
-                    logger.info(f"Using optimized query for pattern: {analysis['pattern']}")
-                    result = await self._execute_optimized_sql(db_uri, analysis["sql"], output_schema)
-                    self.stats["optimized_queries"] += 1
-                else:
-                    logger.info(f"Using full agent: {analysis['reason']}")
-                    result = await self._execute_full_agent(instruction, db_uri, output_schema)
-            else:
-                result = await self._execute_full_agent(instruction, db_uri, output_schema)
+            # 2. 항상 풀 에이전트 경로 사용
+            result = await self._execute_full_agent(instruction, db_uri, output_schema)
             
             # 3. 결과 파싱
             if isinstance(result, str):

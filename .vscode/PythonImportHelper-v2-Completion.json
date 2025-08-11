@@ -1,0 +1,4074 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "override",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "override",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "ClassVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "LiteralString",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "cast",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Set",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "logzero",
+        "description": "logzero",
+        "isExtraImport": true,
+        "detail": "logzero",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "logzero",
+        "description": "logzero",
+        "isExtraImport": true,
+        "detail": "logzero",
+        "documentation": {}
+    },
+    {
+        "label": "ClientSession",
+        "importPath": "mcp.client.session",
+        "description": "mcp.client.session",
+        "isExtraImport": true,
+        "detail": "mcp.client.session",
+        "documentation": {}
+    },
+    {
+        "label": "ClientSession",
+        "importPath": "mcp.client.session",
+        "description": "mcp.client.session",
+        "isExtraImport": true,
+        "detail": "mcp.client.session",
+        "documentation": {}
+    },
+    {
+        "label": "ClientSession",
+        "importPath": "mcp.client.session",
+        "description": "mcp.client.session",
+        "isExtraImport": true,
+        "detail": "mcp.client.session",
+        "documentation": {}
+    },
+    {
+        "label": "sse_client",
+        "importPath": "mcp.client.sse",
+        "description": "mcp.client.sse",
+        "isExtraImport": true,
+        "detail": "mcp.client.sse",
+        "documentation": {}
+    },
+    {
+        "label": "sse_client",
+        "importPath": "mcp.client.sse",
+        "description": "mcp.client.sse",
+        "isExtraImport": true,
+        "detail": "mcp.client.sse",
+        "documentation": {}
+    },
+    {
+        "label": "mcp.types",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mcp.types",
+        "description": "mcp.types",
+        "detail": "mcp.types",
+        "documentation": {}
+    },
+    {
+        "label": "TextContent",
+        "importPath": "mcp.types",
+        "description": "mcp.types",
+        "isExtraImport": true,
+        "detail": "mcp.types",
+        "documentation": {}
+    },
+    {
+        "label": "TextContent",
+        "importPath": "mcp.types",
+        "description": "mcp.types",
+        "isExtraImport": true,
+        "detail": "mcp.types",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "getLogger",
+        "importPath": "logging",
+        "description": "logging",
+        "isExtraImport": true,
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "signal",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "signal",
+        "description": "signal",
+        "detail": "signal",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "urlparse",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "urlunparse",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "parse_qs",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "urlencode",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "urlparse",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "urlparse",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "urlunparse",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "StdioServerParameters",
+        "importPath": "mcp.client.stdio",
+        "description": "mcp.client.stdio",
+        "isExtraImport": true,
+        "detail": "mcp.client.stdio",
+        "documentation": {}
+    },
+    {
+        "label": "stdio_client",
+        "importPath": "mcp.client.stdio",
+        "description": "mcp.client.stdio",
+        "isExtraImport": true,
+        "detail": "mcp.client.stdio",
+        "documentation": {}
+    },
+    {
+        "label": "FastMCP",
+        "importPath": "mcp.server.fastmcp",
+        "description": "mcp.server.fastmcp",
+        "isExtraImport": true,
+        "detail": "mcp.server.fastmcp",
+        "documentation": {}
+    },
+    {
+        "label": "FastMCP",
+        "importPath": "mcp.server.fastmcp",
+        "description": "mcp.server.fastmcp",
+        "isExtraImport": true,
+        "detail": "mcp.server.fastmcp",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncOpenAI",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAI",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "validate_call",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "load_mcp_tools",
+        "importPath": "langchain_mcp_adapters.tools",
+        "description": "langchain_mcp_adapters.tools",
+        "isExtraImport": true,
+        "detail": "langchain_mcp_adapters.tools",
+        "documentation": {}
+    },
+    {
+        "label": "create_react_agent",
+        "importPath": "langgraph.prebuilt",
+        "description": "langgraph.prebuilt",
+        "isExtraImport": true,
+        "detail": "langgraph.prebuilt",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "ChatPromptTemplate",
+        "importPath": "langchain_core.prompts",
+        "description": "langchain_core.prompts",
+        "isExtraImport": true,
+        "detail": "langchain_core.prompts",
+        "documentation": {}
+    },
+    {
+        "label": "PromptSQLAgent",
+        "importPath": "promptsql",
+        "description": "promptsql",
+        "isExtraImport": true,
+        "detail": "promptsql",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_db",
+        "importPath": "promptsql.client",
+        "description": "promptsql.client",
+        "isExtraImport": true,
+        "detail": "promptsql.client",
+        "documentation": {}
+    },
+    {
+        "label": "AgentClientError",
+        "importPath": "promptsql.client",
+        "description": "promptsql.client",
+        "isExtraImport": true,
+        "detail": "promptsql.client",
+        "documentation": {}
+    },
+    {
+        "label": "psycopg",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "psycopg",
+        "description": "psycopg",
+        "detail": "psycopg",
+        "documentation": {}
+    },
+    {
+        "label": "dict_row",
+        "importPath": "psycopg.rows",
+        "description": "psycopg.rows",
+        "isExtraImport": true,
+        "detail": "psycopg.rows",
+        "documentation": {}
+    },
+    {
+        "label": "dict_row",
+        "importPath": "psycopg.rows",
+        "description": "psycopg.rows",
+        "isExtraImport": true,
+        "detail": "psycopg.rows",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "field",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Identifier",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SQL",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "Composable",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SQL",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "psycopg.sql",
+        "description": "psycopg.sql",
+        "isExtraImport": true,
+        "detail": "psycopg.sql",
+        "documentation": {}
+    },
+    {
+        "label": "combinations",
+        "importPath": "itertools",
+        "description": "itertools",
+        "isExtraImport": true,
+        "detail": "itertools",
+        "documentation": {}
+    },
+    {
+        "label": "humanize",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "humanize",
+        "description": "humanize",
+        "detail": "humanize",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnRef",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "JoinExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Node",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SelectStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SelectStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SelectStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Expr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnRef",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "JoinExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Node",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeVar",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SelectStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SortBy",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SortGroupClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_ArrayExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Const",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Expr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Indices",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Indirection",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "A_Star",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Alias",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "BitString",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Boolean",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "BooleanTest",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "BoolExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CaseExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CaseWhen",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ClosePortalStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CoalesceExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CollateClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnRef",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CommonTableExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "CreateExtensionStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "DeallocateStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "DeclareCursorStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "DefElem",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "FetchStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Float",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "FromExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "FuncCall",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "GroupingFunc",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "GroupingSet",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Integer",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "JoinExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "MinMaxExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "NamedArgExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "Node",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "NotifyStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "NullTest",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ParamRef",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "PrepareStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeFunction",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeSubselect",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeTableFunc",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeTableFuncCol",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeTableSample",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RangeVar",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RawStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ResTarget",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RowCompareExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "RowExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ScalarArrayOpExpr",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SelectStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SortBy",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SortGroupClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SQLValueFunction",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "String",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "SubLink",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "TableFunc",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "TableSampleClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "TargetEntry",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "TypeCast",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "TypeName",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "VacuumStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "VariableShowStmt",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "WindowClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "WindowDef",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "WindowFunc",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "WithClause",
+        "importPath": "pglast.ast",
+        "description": "pglast.ast",
+        "isExtraImport": true,
+        "detail": "pglast.ast",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "pglast",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pglast",
+        "description": "pglast",
+        "detail": "pglast",
+        "documentation": {}
+    },
+    {
+        "label": "parse_sql",
+        "importPath": "pglast",
+        "description": "pglast",
+        "isExtraImport": true,
+        "detail": "pglast",
+        "documentation": {}
+    },
+    {
+        "label": "parse_sql",
+        "importPath": "pglast",
+        "description": "pglast",
+        "isExtraImport": true,
+        "detail": "pglast",
+        "documentation": {}
+    },
+    {
+        "label": "parse_sql",
+        "importPath": "pglast",
+        "description": "pglast",
+        "isExtraImport": true,
+        "detail": "pglast",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "instructor",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "instructor",
+        "description": "instructor",
+        "detail": "instructor",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorResult",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorResult",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanArtifact",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorResult",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanArtifact",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanArtifact",
+        "importPath": "postgres_mcp.artifacts",
+        "description": "postgres_mcp.artifacts",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanTool",
+        "importPath": "postgres_mcp.explain.explain_plan",
+        "description": "postgres_mcp.explain.explain_plan",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.explain.explain_plan",
+        "documentation": {}
+    },
+    {
+        "label": "TableAliasVisitor",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "DbConnPool",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "obfuscate_password",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SafeSqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SafeSqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "DbConnPool",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "reset_postgres_version_cache",
+        "importPath": "postgres_mcp.sql",
+        "description": "postgres_mcp.sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql",
+        "documentation": {}
+    },
+    {
+        "label": "Visitor",
+        "importPath": "pglast.visitors",
+        "description": "pglast.visitors",
+        "isExtraImport": true,
+        "detail": "pglast.visitors",
+        "documentation": {}
+    },
+    {
+        "label": "A_Expr_Kind",
+        "importPath": "pglast.enums",
+        "description": "pglast.enums",
+        "isExtraImport": true,
+        "detail": "pglast.enums",
+        "documentation": {}
+    },
+    {
+        "label": "LiteralString",
+        "importPath": "typing_extensions",
+        "description": "typing_extensions",
+        "isExtraImport": true,
+        "detail": "typing_extensions",
+        "documentation": {}
+    },
+    {
+        "label": "LiteralString",
+        "importPath": "typing_extensions",
+        "description": "typing_extensions",
+        "isExtraImport": true,
+        "detail": "typing_extensions",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncConnectionPool",
+        "importPath": "psycopg_pool",
+        "description": "psycopg_pool",
+        "isExtraImport": true,
+        "detail": "psycopg_pool",
+        "documentation": {}
+    },
+    {
+        "label": "difflib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "difflib",
+        "description": "difflib",
+        "detail": "difflib",
+        "documentation": {}
+    },
+    {
+        "label": "define",
+        "importPath": "attrs",
+        "description": "attrs",
+        "isExtraImport": true,
+        "detail": "attrs",
+        "documentation": {}
+    },
+    {
+        "label": "field",
+        "importPath": "attrs",
+        "description": "attrs",
+        "isExtraImport": true,
+        "detail": "attrs",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseTuningAdvisor",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseTuningAdvisor",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnCollector",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConditionColumnCollector",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseTuningAdvisor",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "IndexRecommendation",
+        "importPath": "postgres_mcp.index.dta_calc",
+        "description": "postgres_mcp.index.dta_calc",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "wraps",
+        "importPath": "functools",
+        "description": "functools",
+        "isExtraImport": true,
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
+        "label": "pytest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest",
+        "description": "pytest",
+        "detail": "pytest",
+        "documentation": {}
+    },
+    {
+        "label": "pytest_asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest_asyncio",
+        "description": "pytest_asyncio",
+        "detail": "pytest_asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "IndexTuningResult",
+        "importPath": "postgres_mcp.index.index_opt_base",
+        "description": "postgres_mcp.index.index_opt_base",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "PG_STAT_STATEMENTS",
+        "importPath": "postgres_mcp.top_queries",
+        "description": "postgres_mcp.top_queries",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.top_queries",
+        "documentation": {}
+    },
+    {
+        "label": "TopQueriesCalc",
+        "importPath": "postgres_mcp.top_queries",
+        "description": "postgres_mcp.top_queries",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.top_queries",
+        "documentation": {}
+    },
+    {
+        "label": "TopQueriesCalc",
+        "importPath": "postgres_mcp.top_queries",
+        "description": "postgres_mcp.top_queries",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.top_queries",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseHealthTool",
+        "importPath": "postgres_mcp.database_health",
+        "description": "postgres_mcp.database_health",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.database_health",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "Mock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "call",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "call",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "MagicMock",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "patch",
+        "importPath": "unittest.mock",
+        "description": "unittest.mock",
+        "isExtraImport": true,
+        "detail": "unittest.mock",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanTool",
+        "importPath": "postgres_mcp.explain",
+        "description": "postgres_mcp.explain",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.explain",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanTool",
+        "importPath": "postgres_mcp.explain",
+        "description": "postgres_mcp.explain",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.explain",
+        "documentation": {}
+    },
+    {
+        "label": "postgres_mcp.server",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "explain_query",
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "AccessMode",
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "get_sql_driver",
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "AccessMode",
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "get_sql_driver",
+        "importPath": "postgres_mcp.server",
+        "description": "postgres_mcp.server",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "DbConnPool",
+        "importPath": "postgres_mcp.sql.sql_driver",
+        "description": "postgres_mcp.sql.sql_driver",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "DbConnPool",
+        "importPath": "postgres_mcp.sql.sql_driver",
+        "description": "postgres_mcp.sql.sql_driver",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "importPath": "postgres_mcp.sql.sql_driver",
+        "description": "postgres_mcp.sql.sql_driver",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "postgres_mcp.top_queries.top_queries_calc",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "postgres_mcp.top_queries.top_queries_calc",
+        "description": "postgres_mcp.top_queries.top_queries_calc",
+        "detail": "postgres_mcp.top_queries.top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ExtensionStatus",
+        "importPath": "postgres_mcp.sql.extension_utils",
+        "description": "postgres_mcp.sql.extension_utils",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql.extension_utils",
+        "documentation": {}
+    },
+    {
+        "label": "SafeSqlDriver",
+        "importPath": "postgres_mcp.sql.safe_sql",
+        "description": "postgres_mcp.sql.safe_sql",
+        "isExtraImport": true,
+        "detail": "postgres_mcp.sql.safe_sql",
+        "documentation": {}
+    },
+    {
+        "label": "create_postgres_container",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "docker",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "docker",
+        "description": "docker",
+        "detail": "docker",
+        "documentation": {}
+    },
+    {
+        "label": "errors",
+        "importPath": "docker",
+        "description": "docker",
+        "isExtraImport": true,
+        "detail": "docker",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"Hebbian-data-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"Hebbian-data-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"Hebbian-data-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"Hebbian-data-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"Hebbian-data-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "AgentClientError",
+        "kind": 6,
+        "importPath": "agent.client",
+        "description": "agent.client",
+        "peekOfCode": "class AgentClientError(Exception):\n    \"\"\"Custom exception for the agent client.\"\"\"\n    pass\ndef _generate_cache_key(instruction: str, db_uri: str) -> str:\n    normalized_instruction = \" \".join(instruction.lower().strip().split())\n    uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]\n    full_string = f\"{normalized_instruction}:{uri_hash}\"\n    return hashlib.md5(full_string.encode()).hexdigest()\ndef _get_from_cache(instruction: str, db_uri: str, ttl: int = 1800) -> Optional[Any]:\n    key = _generate_cache_key(instruction, db_uri)",
+        "detail": "agent.client",
+        "documentation": {}
+    },
+    {
+        "label": "get_cache_stats",
+        "kind": 2,
+        "importPath": "agent.client",
+        "description": "agent.client",
+        "peekOfCode": "def get_cache_stats() -> Dict[str, Any]:\n    \"\"\"캐시 통계 조회 - 디버깅용\"\"\"\n    current_time = time.time()\n    active_entries = sum(1 for _, expires_at in _cache.values() if current_time < expires_at)\n    hit_rate = _cache_stats[\"hits\"] / (_cache_stats[\"hits\"] + _cache_stats[\"misses\"]) * 100 if (_cache_stats[\"hits\"] + _cache_stats[\"misses\"]) > 0 else 0\n    return {\n        \"total_entries\": len(_cache),\n        \"active_entries\": active_entries,\n        \"hit_rate\": round(hit_rate, 2),\n        **_cache_stats",
+        "detail": "agent.client",
+        "documentation": {}
+    },
+    {
+        "label": "clear_cache",
+        "kind": 2,
+        "importPath": "agent.client",
+        "description": "agent.client",
+        "peekOfCode": "def clear_cache(db_uri: Optional[str] = None) -> None:\n    global _cache\n    if db_uri:\n        uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]\n        keys_to_delete = [key for key in _cache.keys() if f\":{uri_hash}\" in key]\n        for key in keys_to_delete:\n            if key in _cache:\n                del _cache[key]\n        logger.info(f\"Cache cleared for database: {db_uri[:20]}...\")\n    else:",
+        "detail": "agent.client",
+        "documentation": {}
+    },
+    {
+        "label": "get_cached_instructions",
+        "kind": 2,
+        "importPath": "agent.client",
+        "description": "agent.client",
+        "peekOfCode": "def get_cached_instructions(db_uri: Optional[str] = None) -> List[str]:\n    stats = get_cache_stats()\n    return [f\"Total cached entries: {stats['active_entries']} (hit rate: {stats['hit_rate']}%)\"]",
+        "detail": "agent.client",
+        "documentation": {}
+    },
+    {
+        "label": "_cache_stats",
+        "kind": 5,
+        "importPath": "agent.client",
+        "description": "agent.client",
+        "peekOfCode": "_cache_stats = {\"hits\": 0, \"misses\": 0, \"sets\": 0}\nclass AgentClientError(Exception):\n    \"\"\"Custom exception for the agent client.\"\"\"\n    pass\ndef _generate_cache_key(instruction: str, db_uri: str) -> str:\n    normalized_instruction = \" \".join(instruction.lower().strip().split())\n    uri_hash = hashlib.md5(db_uri.encode()).hexdigest()[:8]\n    full_string = f\"{normalized_instruction}:{uri_hash}\"\n    return hashlib.md5(full_string.encode()).hexdigest()\ndef _get_from_cache(instruction: str, db_uri: str, ttl: int = 1800) -> Optional[Any]:",
+        "detail": "agent.client",
+        "documentation": {}
+    },
+    {
+        "label": "format_text_response",
+        "kind": 2,
+        "importPath": "agent.main",
+        "description": "agent.main",
+        "peekOfCode": "def format_text_response(text: Any) -> list[types.TextContent]:\n    \"\"\"Formats a string into a standard MCP text response.\"\"\"\n    return [types.TextContent(type=\"text\", text=str(text))]\ndef format_error_response(error: str) -> list[types.TextContent]:\n    \"\"\"Formats an error string into a standard MCP error response.\"\"\"\n    logger.error(f\"Error response: {error}\")\n    return format_text_response(f\"Error: {error}\")\n@mcp.tool(\n    description=\"Fetches data from a database using a natural language instruction and returns it in a specified JSON format.\"\n)",
+        "detail": "agent.main",
+        "documentation": {}
+    },
+    {
+        "label": "format_error_response",
+        "kind": 2,
+        "importPath": "agent.main",
+        "description": "agent.main",
+        "peekOfCode": "def format_error_response(error: str) -> list[types.TextContent]:\n    \"\"\"Formats an error string into a standard MCP error response.\"\"\"\n    logger.error(f\"Error response: {error}\")\n    return format_text_response(f\"Error: {error}\")\n@mcp.tool(\n    description=\"Fetches data from a database using a natural language instruction and returns it in a specified JSON format.\"\n)\nasync def fetch_db(\n    instruction: str = Field(\n        description=\"The natural language instruction for what data to fetch. For example: 'list all schemas' or 'find the top 5 largest tables'.\"",
+        "detail": "agent.main",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "agent.main",
+        "description": "agent.main",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nload_dotenv()\n# Initialize FastMCP for our new agent server\nmcp = FastMCP(\"promptsql\")\n# Global shutdown flag\nshutdown_in_progress = False\ndef format_text_response(text: Any) -> list[types.TextContent]:\n    \"\"\"Formats a string into a standard MCP text response.\"\"\"\n    return [types.TextContent(type=\"text\", text=str(text))]\ndef format_error_response(error: str) -> list[types.TextContent]:",
+        "detail": "agent.main",
+        "documentation": {}
+    },
+    {
+        "label": "mcp",
+        "kind": 5,
+        "importPath": "agent.main",
+        "description": "agent.main",
+        "peekOfCode": "mcp = FastMCP(\"promptsql\")\n# Global shutdown flag\nshutdown_in_progress = False\ndef format_text_response(text: Any) -> list[types.TextContent]:\n    \"\"\"Formats a string into a standard MCP text response.\"\"\"\n    return [types.TextContent(type=\"text\", text=str(text))]\ndef format_error_response(error: str) -> list[types.TextContent]:\n    \"\"\"Formats an error string into a standard MCP error response.\"\"\"\n    logger.error(f\"Error response: {error}\")\n    return format_text_response(f\"Error: {error}\")",
+        "detail": "agent.main",
+        "documentation": {}
+    },
+    {
+        "label": "shutdown_in_progress",
+        "kind": 5,
+        "importPath": "agent.main",
+        "description": "agent.main",
+        "peekOfCode": "shutdown_in_progress = False\ndef format_text_response(text: Any) -> list[types.TextContent]:\n    \"\"\"Formats a string into a standard MCP text response.\"\"\"\n    return [types.TextContent(type=\"text\", text=str(text))]\ndef format_error_response(error: str) -> list[types.TextContent]:\n    \"\"\"Formats an error string into a standard MCP error response.\"\"\"\n    logger.error(f\"Error response: {error}\")\n    return format_text_response(f\"Error: {error}\")\n@mcp.tool(\n    description=\"Fetches data from a database using a natural language instruction and returns it in a specified JSON format.\"",
+        "detail": "agent.main",
+        "documentation": {}
+    },
+    {
+        "label": "PromptSQLCache",
+        "kind": 6,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "class PromptSQLCache:\n    \"\"\"내장 캐싱 시스템\"\"\"\n    def __init__(self, default_ttl: int = 300):\n        self.cache: Dict[str, tuple] = {}\n        self.default_ttl = default_ttl\n        self.stats = {\n            \"hits\": 0,\n            \"misses\": 0,\n            \"sets\": 0,\n            \"clears\": 0",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "PromptSQLAgent",
+        "kind": 6,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "class PromptSQLAgent:\n    \"\"\"메인 PromptSQL 에이전트 클래스 (고정 SQL 최적화 제거, 캐싱만 유지)\"\"\"\n    def __init__(self, cache_ttl: int = 300):\n        \"\"\"\n        Args:\n            cache_ttl: 캐시 TTL (초, 기본 5분)\n            enable_optimization: 쿼리 최적화 활성화 여부\n        \"\"\"\n        self.cache = PromptSQLCache(cache_ttl)\n        # 통계",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "get_global_agent",
+        "kind": 2,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "def get_global_agent() -> PromptSQLAgent:\n    \"\"\"글로벌 에이전트 인스턴스 반환\"\"\"\n    global _global_agent\n    if _global_agent is None:\n        _global_agent = PromptSQLAgent()\n    return _global_agent\n# Backward compatibility: keep Hebbian names as aliases\nHebbianCache = PromptSQLCache\nHebbianAgent = PromptSQLAgent",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "agent",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "agent = PromptSQLAgent()\nresult = await agent.query(\"Show me all deals by stage\", db_uri=\"postgresql://...\")\n\"\"\"\nimport asyncio\nimport json\nimport logging\nimport os\nimport time\nimport hashlib\nfrom typing import Any, Dict, List, Optional, Union",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "result = await agent.query(\"Show me all deals by stage\", db_uri=\"postgresql://...\")\n\"\"\"\nimport asyncio\nimport json\nimport logging\nimport os\nimport time\nimport hashlib\nfrom typing import Any, Dict, List, Optional, Union\nfrom dotenv import load_dotenv",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass PromptSQLCache:\n    \"\"\"내장 캐싱 시스템\"\"\"\n    def __init__(self, default_ttl: int = 300):\n        self.cache: Dict[str, tuple] = {}\n        self.default_ttl = default_ttl\n        self.stats = {\n            \"hits\": 0,\n            \"misses\": 0,\n            \"sets\": 0,",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "_global_agent",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "_global_agent = None\ndef get_global_agent() -> PromptSQLAgent:\n    \"\"\"글로벌 에이전트 인스턴스 반환\"\"\"\n    global _global_agent\n    if _global_agent is None:\n        _global_agent = PromptSQLAgent()\n    return _global_agent\n# Backward compatibility: keep Hebbian names as aliases\nHebbianCache = PromptSQLCache\nHebbianAgent = PromptSQLAgent",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "HebbianCache",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "HebbianCache = PromptSQLCache\nHebbianAgent = PromptSQLAgent",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "HebbianAgent",
+        "kind": 5,
+        "importPath": "agent.promptsql_agent",
+        "description": "agent.promptsql_agent",
+        "peekOfCode": "HebbianAgent = PromptSQLAgent",
+        "detail": "agent.promptsql_agent",
+        "documentation": {}
+    },
+    {
+        "label": "print_items",
+        "kind": 2,
+        "importPath": "agent.test_client",
+        "description": "agent.test_client",
+        "peekOfCode": "def print_items(name: str, result: Any) -> None:\n    \"\"\"Print items with formatting.\n    Args:\n        name: Category name (tools/resources/prompts)\n        result: Result object containing items list\n    \"\"\"\n    logger.info(f\"Available {name}:\")\n    items = getattr(result, name)\n    if items:\n        for item in items:",
+        "detail": "agent.test_client",
+        "documentation": {}
+    },
+    {
+        "label": "QueryRequest",
+        "kind": 6,
+        "importPath": "dashboard.backend.main",
+        "description": "dashboard.backend.main",
+        "peekOfCode": "class QueryRequest(BaseModel):\n    instruction: str\n@app.post(\"/api/query\")\nasync def post_query(request: QueryRequest):\n    \"\"\"\n    This endpoint is now a simple proxy to the agent.\n    It trusts the agent's `fetch_db` function to return a clean,\n    usable JSON object, and does no parsing or cleanup itself.\n    \"\"\"\n    db_uri = os.getenv(\"DATABASE_URI\")",
+        "detail": "dashboard.backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "dashboard.backend.main",
+        "description": "dashboard.backend.main",
+        "peekOfCode": "app = FastAPI()\n# Configure CORS to allow requests from the React frontend\norigins = [os.getenv(\"FRONTEND_URL\", \"http://localhost:5173\")]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)",
+        "detail": "dashboard.backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "origins",
+        "kind": 5,
+        "importPath": "dashboard.backend.main",
+        "description": "dashboard.backend.main",
+        "peekOfCode": "origins = [os.getenv(\"FRONTEND_URL\", \"http://localhost:5173\")]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\nclass QueryRequest(BaseModel):\n    instruction: str",
+        "detail": "dashboard.backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "dashboard.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "dashboard_before.backend.main",
+        "description": "dashboard_before.backend.main",
+        "peekOfCode": "app = FastAPI()\n# Allow CORS for frontend development\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\nasync def get_db_connection():",
+        "detail": "dashboard_before.backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "description": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "dashboard_before.frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"postgres-mcp\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"postgres-mcp\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"postgres-mcp\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"postgres-mcp\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"postgres-mcp\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": "postgres-mcp..venv.bin.activate_this",
+        "description": "postgres-mcp..venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": "postgres-mcp..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "BufferHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.buffer_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.buffer_health_calc",
+        "peekOfCode": "class BufferHealthCalc:\n    _cached_indexes: list[dict[str, Any]] | None = None\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def index_hit_rate(self, threshold: float = 0.95) -> str:\n        \"\"\"Calculate the index cache hit rate.\n        Returns:\n            String describing the index cache hit rate as a percentage and comparison to threshold\n        \"\"\"\n        result = await self.sql_driver.execute_query(\"\"\"",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.buffer_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionHealthMetrics",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "peekOfCode": "class ConnectionHealthMetrics:\n    total_connections: int\n    idle_connections: int\n    max_total_connections: int\n    max_idle_connections: int\n    is_total_connections_healthy: bool\n    is_idle_connections_healthy: bool\n    @property\n    def is_healthy(self) -> bool:\n        return self.is_total_connections_healthy and self.is_idle_connections_healthy",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "peekOfCode": "class ConnectionHealthCalc:\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        max_total_connections: int = 500,\n        max_idle_connections: int = 100,\n    ):\n        self.sql_driver = sql_driver\n        self.max_total_connections = max_total_connections\n        self.max_idle_connections = max_idle_connections",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.connection_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConstraintMetrics",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "peekOfCode": "class ConstraintMetrics:\n    schema: str\n    table: str\n    name: str\n    referenced_schema: str | None\n    referenced_table: str | None\nclass ConstraintHealthCalc:\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def invalid_constraints_check(self) -> str:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConstraintHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "peekOfCode": "class ConstraintHealthCalc:\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def invalid_constraints_check(self) -> str:\n        \"\"\"Check for any invalid constraints in the database.\n        Returns:\n            String describing any invalid constraints found\n        \"\"\"\n        metrics = await self._get_invalid_constraints()\n        if not metrics:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.constraint_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "HealthType",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "peekOfCode": "class HealthType(str, Enum):\n    INDEX = \"index\"\n    CONNECTION = \"connection\"\n    VACUUM = \"vacuum\"\n    SEQUENCE = \"sequence\"\n    REPLICATION = \"replication\"\n    BUFFER = \"buffer\"\n    CONSTRAINT = \"constraint\"\n    ALL = \"all\"\nclass DatabaseHealthTool:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseHealthTool",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "peekOfCode": "class DatabaseHealthTool:\n    \"\"\"Tool for analyzing database health metrics.\"\"\"\n    def __init__(self, sql_driver):\n        self.sql_driver = sql_driver\n    async def health(self, health_type: str) -> str:\n        \"\"\"Run database health checks for the specified components.\n        Args:\n            health_type: Comma-separated list of health check types to perform\n                         Valid values: index, connection, vacuum, sequence, replication, buffer, constraint, all\n        Returns:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "documentation": {}
+    },
+    {
+        "label": "ResponseType",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "peekOfCode": "ResponseType = List[types.TextContent | types.ImageContent | types.EmbeddedResource]\nlogger = logging.getLogger(__name__)\nclass HealthType(str, Enum):\n    INDEX = \"index\"\n    CONNECTION = \"connection\"\n    VACUUM = \"vacuum\"\n    SEQUENCE = \"sequence\"\n    REPLICATION = \"replication\"\n    BUFFER = \"buffer\"\n    CONSTRAINT = \"constraint\"",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass HealthType(str, Enum):\n    INDEX = \"index\"\n    CONNECTION = \"connection\"\n    VACUUM = \"vacuum\"\n    SEQUENCE = \"sequence\"\n    REPLICATION = \"replication\"\n    BUFFER = \"buffer\"\n    CONSTRAINT = \"constraint\"\n    ALL = \"all\"",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.database_health",
+        "documentation": {}
+    },
+    {
+        "label": "IndexHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.index_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.index_health_calc",
+        "peekOfCode": "class IndexHealthCalc:\n    _cached_indexes: list[dict[str, Any]] | None = None\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def invalid_index_check(self) -> str:\n        indexes = await self._indexes()\n        # Check for invalid indexes being created\n        invalid_indexes = [idx for idx in indexes if not idx[\"valid\"]]\n        if not invalid_indexes:\n            return \"No invalid indexes found.\"",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.index_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ReplicationSlot",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "peekOfCode": "class ReplicationSlot:\n    slot_name: str\n    database: str\n    active: bool\n@dataclass\nclass ReplicationMetrics:\n    is_replica: bool\n    replication_lag_seconds: Optional[float]\n    is_replicating: bool\n    replication_slots: list[ReplicationSlot]",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ReplicationMetrics",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "peekOfCode": "class ReplicationMetrics:\n    is_replica: bool\n    replication_lag_seconds: Optional[float]\n    is_replicating: bool\n    replication_slots: list[ReplicationSlot]\nclass ReplicationCalc:\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n        self._server_version: Optional[int] = None\n        self._feature_support: dict[str, bool] = {}",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ReplicationCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "peekOfCode": "class ReplicationCalc:\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n        self._server_version: Optional[int] = None\n        self._feature_support: dict[str, bool] = {}\n    async def replication_health_check(self) -> str:\n        \"\"\"Check replication health including lag and slots.\"\"\"\n        metrics = await self._get_replication_metrics()\n        result = []\n        if metrics.is_replica:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.replication_calc",
+        "documentation": {}
+    },
+    {
+        "label": "SequenceMetrics",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "peekOfCode": "class SequenceMetrics:\n    schema: str\n    table: str\n    column: str\n    sequence: str\n    column_type: str\n    last_value: int\n    max_value: int\n    is_healthy: bool\n    readable: bool = True",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "SequenceHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "peekOfCode": "class SequenceHealthCalc:\n    def __init__(self, sql_driver: SqlDriver, threshold: float = 0.9):\n        \"\"\"Initialize sequence health calculator.\n        Args:\n            sql_driver: SQL driver for database access\n            threshold: Percentage (as decimal) of sequence usage that triggers warning\n        \"\"\"\n        self.sql_driver = sql_driver\n        self.threshold = threshold\n    async def sequence_danger_check(self) -> str:",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.sequence_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionIdMetrics",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "peekOfCode": "class TransactionIdMetrics:\n    schema: str\n    table: str\n    transactions_left: int\n    is_healthy: bool\nclass VacuumHealthCalc:\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        threshold: int = 10000000,",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "VacuumHealthCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "description": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "peekOfCode": "class VacuumHealthCalc:\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        threshold: int = 10000000,\n        max_value: int = 2146483648,\n    ):\n        self.sql_driver = sql_driver\n        self.threshold = threshold\n        self.max_value = max_value",
+        "detail": "postgres-mcp.src.postgres_mcp.database_health.vacuum_health_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanTool",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "description": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "peekOfCode": "class ExplainPlanTool:\n    \"\"\"Tool for generating and analyzing PostgreSQL explain plans.\"\"\"\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def replace_query_parameters_if_needed(self, sql_query: str) -> tuple[str, bool]:\n        \"\"\"Replace bind variables with sample values in a query.\"\"\"\n        use_generic_plan = False\n        has_bind_variables = self._has_bind_variables(sql_query)\n        # If query has bind variables, check PostgreSQL version for generic plan support\n        if has_bind_variables:",
+        "detail": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "description": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nif TYPE_CHECKING:\n    from ..sql.sql_driver import SqlDriver\nclass ExplainPlanTool:\n    \"\"\"Tool for generating and analyzing PostgreSQL explain plans.\"\"\"\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n    async def replace_query_parameters_if_needed(self, sql_query: str) -> tuple[str, bool]:\n        \"\"\"Replace bind variables with sample values in a query.\"\"\"\n        use_generic_plan = False",
+        "detail": "postgres-mcp.src.postgres_mcp.explain.explain_plan",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseTuningAdvisor",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "description": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "peekOfCode": "class DatabaseTuningAdvisor(IndexTuningBase):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        budget_mb: int = -1,  # no limit by default\n        max_runtime_seconds: int = 30,  # 30 seconds\n        max_index_width: int = 3,\n        min_column_usage: int = 1,  # skip columns used in fewer than this many queries\n        seed_columns_count: int = 3,  # how many single-col seeds to pick\n        pareto_alpha: float = 2.0,",
+        "detail": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ConditionColumnCollector",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "description": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "peekOfCode": "class ConditionColumnCollector(ColumnCollector):\n    \"\"\"\n    A specialized version of ColumnCollector that only collects columns used in\n    WHERE, JOIN, HAVING conditions, and properly resolves column aliases.\n    \"\"\"\n    def __init__(self) -> None:\n        super().__init__()\n        self.condition_columns = {}  # Specifically for columns in conditions\n        self.in_condition = False  # Flag to track if we're inside a condition\n    def __call__(self, node):",
+        "detail": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "description": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n# --- Data Classes ---\nlogger = logging.getLogger(__name__)\nclass DatabaseTuningAdvisor(IndexTuningBase):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        budget_mb: int = -1,  # no limit by default\n        max_runtime_seconds: int = 30,  # 30 seconds\n        max_index_width: int = 3,",
+        "detail": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "description": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass DatabaseTuningAdvisor(IndexTuningBase):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        budget_mb: int = -1,  # no limit by default\n        max_runtime_seconds: int = 30,  # 30 seconds\n        max_index_width: int = 3,\n        min_column_usage: int = 1,  # skip columns used in fewer than this many queries\n        seed_columns_count: int = 3,  # how many single-col seeds to pick",
+        "detail": "postgres-mcp.src.postgres_mcp.index.dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "IndexRecommendation",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "class IndexRecommendation:\n    \"\"\"Represents a database index with size estimation and definition.\"\"\"\n    _definition: IndexDefinition\n    estimated_size_bytes: int = 0\n    potential_problematic_reason: str | None = None\n    def __init__(\n        self,\n        table: str,\n        columns: tuple[str, ...],\n        using: str = \"btree\",",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "IndexRecommendationAnalysis",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "class IndexRecommendationAnalysis:\n    \"\"\"Represents a recommended index with benefit estimation.\"\"\"\n    index_recommendation: IndexRecommendation\n    progressive_base_cost: float\n    progressive_recommendation_cost: float\n    individual_base_cost: float\n    individual_recommendation_cost: float\n    queries: list[str]\n    definition: str\n    @property",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "IndexTuningResult",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "class IndexTuningResult:\n    \"\"\"Results of index tuning analysis.\"\"\"\n    # Session ID for tracing\n    session_id: str\n    # Input parameters\n    budget_mb: int  # Tuning budget in MB\n    workload_source: str = \"n/a\"  # 'args', 'query_list', 'query_store', 'sql_file'\n    workload: list[dict[str, Any]] | None = None\n    # Output results\n    recommendations: list[IndexRecommendationAnalysis] = field(default_factory=list)",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "IndexTuningBase",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "class IndexTuningBase(ABC):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n    ):\n        \"\"\"\n        :param sql_driver: Database access\n        \"\"\"\n        self.sql_driver = sql_driver\n        # Add memoization caches",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "pp_list",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "def pp_list(lst: list[Any]) -> str:\n    \"\"\"Pretty print a list for debugging.\"\"\"\n    return (\"\\n  - \" if len(lst) > 0 else \"\") + \"\\n  - \".join([str(item) for item in lst])\n@dataclass\nclass IndexRecommendation:\n    \"\"\"Represents a database index with size estimation and definition.\"\"\"\n    _definition: IndexDefinition\n    estimated_size_bytes: int = 0\n    potential_problematic_reason: str | None = None\n    def __init__(",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "candidate_str",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "def candidate_str(indexes: Iterable[IndexDefinition] | Iterable[IndexRecommendation] | Iterable[IndexRecommendationAnalysis]) -> str:\n    return \", \".join(f\"{idx.table}({','.join(idx.columns)})\" for idx in indexes) if indexes else \"(no indexes)\"\nclass IndexTuningBase(ABC):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n    ):\n        \"\"\"\n        :param sql_driver: Database access\n        \"\"\"",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nMAX_NUM_INDEX_TUNING_QUERIES = 10\ndef pp_list(lst: list[Any]) -> str:\n    \"\"\"Pretty print a list for debugging.\"\"\"\n    return (\"\\n  - \" if len(lst) > 0 else \"\") + \"\\n  - \".join([str(item) for item in lst])\n@dataclass\nclass IndexRecommendation:\n    \"\"\"Represents a database index with size estimation and definition.\"\"\"\n    _definition: IndexDefinition\n    estimated_size_bytes: int = 0",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_NUM_INDEX_TUNING_QUERIES",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "description": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "peekOfCode": "MAX_NUM_INDEX_TUNING_QUERIES = 10\ndef pp_list(lst: list[Any]) -> str:\n    \"\"\"Pretty print a list for debugging.\"\"\"\n    return (\"\\n  - \" if len(lst) > 0 else \"\") + \"\\n  - \".join([str(item) for item in lst])\n@dataclass\nclass IndexRecommendation:\n    \"\"\"Represents a database index with size estimation and definition.\"\"\"\n    _definition: IndexDefinition\n    estimated_size_bytes: int = 0\n    potential_problematic_reason: str | None = None",
+        "detail": "postgres-mcp.src.postgres_mcp.index.index_opt_base",
+        "documentation": {}
+    },
+    {
+        "label": "Index",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "description": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "peekOfCode": "class Index(BaseModel):\n    table_name: str\n    columns: tuple[str, ...]\n    def __hash__(self):\n        return hash((self.table_name, self.columns))\n    def __eq__(self, other):\n        if not isinstance(other, Index):\n            return False\n        return self.table_name == other.table_name and self.columns == other.columns\n    def to_index_recommendation(self) -> IndexRecommendation:",
+        "detail": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "documentation": {}
+    },
+    {
+        "label": "IndexingAlternative",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "description": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "peekOfCode": "class IndexingAlternative(BaseModel):\n    alternatives: list[set[Index]]\n@dataclass\nclass ScoredIndexes:\n    indexes: set[Index]\n    execution_cost: float\n    index_size: float\n    objective_score: float\nclass LLMOptimizerTool(IndexTuningBase):\n    def __init__(",
+        "detail": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "documentation": {}
+    },
+    {
+        "label": "ScoredIndexes",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "description": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "peekOfCode": "class ScoredIndexes:\n    indexes: set[Index]\n    execution_cost: float\n    index_size: float\n    objective_score: float\nclass LLMOptimizerTool(IndexTuningBase):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        max_no_progress_attempts: int = 5,",
+        "detail": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "documentation": {}
+    },
+    {
+        "label": "LLMOptimizerTool",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "description": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "peekOfCode": "class LLMOptimizerTool(IndexTuningBase):\n    def __init__(\n        self,\n        sql_driver: SqlDriver,\n        max_no_progress_attempts: int = 5,\n        pareto_alpha: float = 2.0,\n    ):\n        super().__init__(sql_driver)\n        self.sql_driver = sql_driver\n        self.max_no_progress_attempts = max_no_progress_attempts",
+        "detail": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "description": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n# We introduce a Pydantic index class to facilitate communication with the LLM\n# via the instructor library.\nclass Index(BaseModel):\n    table_name: str\n    columns: tuple[str, ...]\n    def __hash__(self):\n        return hash((self.table_name, self.columns))\n    def __eq__(self, other):\n        if not isinstance(other, Index):",
+        "detail": "postgres-mcp.src.postgres_mcp.index.llm_opt",
+        "documentation": {}
+    },
+    {
+        "label": "TextPresentation",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "description": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "peekOfCode": "class TextPresentation:\n    \"\"\"Text-based presentation of index tuning recommendations.\"\"\"\n    def __init__(self, sql_driver: SqlDriver, index_tuning: IndexTuningBase):\n        \"\"\"\n        Initialize the presentation.\n        Args:\n            conn: The PostgreSQL connection object\n        \"\"\"\n        self.sql_driver = sql_driver\n        self.index_tuning = index_tuning",
+        "detail": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "description": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass TextPresentation:\n    \"\"\"Text-based presentation of index tuning recommendations.\"\"\"\n    def __init__(self, sql_driver: SqlDriver, index_tuning: IndexTuningBase):\n        \"\"\"\n        Initialize the presentation.\n        Args:\n            conn: The PostgreSQL connection object\n        \"\"\"\n        self.sql_driver = sql_driver",
+        "detail": "postgres-mcp.src.postgres_mcp.index.presentation",
+        "documentation": {}
+    },
+    {
+        "label": "TableAliasVisitor",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "description": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "peekOfCode": "class TableAliasVisitor(Visitor):\n    \"\"\"Extracts table aliases and names from the SQL AST.\"\"\"\n    def __init__(self) -> None:\n        super().__init__()  # Initialize the base Visitor class\n        self.aliases: dict[str, str] = {}\n        self.tables: set[str] = set()\n    def __call__(self, node):\n        super().__call__(node)\n        return self.aliases, self.tables\n    def visit_RangeVar(self, ancestors: list[Node], node: Node) -> None:  # noqa: N802",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnCollector",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "description": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "peekOfCode": "class ColumnCollector(Visitor):\n    \"\"\"\n    Collects columns used in WHERE, JOIN, ORDER BY, GROUP BY, HAVING, and SELECT clauses.\n    With improved handling of column aliases.\n    \"\"\"\n    def __init__(self) -> None:\n        super().__init__()\n        self.context_stack = []  # Stack of (tables, aliases) for each scope\n        self.columns = {}  # Collected columns, keyed by table\n        self.target_list = None",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "documentation": {}
+    },
+    {
+        "label": "SqlBindParams",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "description": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "peekOfCode": "class SqlBindParams:\n    \"\"\"\n    Replaces parameter placeholders with appropriate values based on column statistics.\n    \"\"\"\n    def __init__(self, sql_driver: SqlDriver):\n        self.sql_driver = sql_driver\n        self._column_stats_cache = {}\n    async def replace_parameters(self, query: str) -> str:\n        \"\"\"Replace parameter placeholders with appropriate values based on column statistics.\n        This handles queries from pg_stat_statements where literals",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "description": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n# --- Visitor Classes ---\nclass TableAliasVisitor(Visitor):\n    \"\"\"Extracts table aliases and names from the SQL AST.\"\"\"\n    def __init__(self) -> None:\n        super().__init__()  # Initialize the base Visitor class\n        self.aliases: dict[str, str] = {}\n        self.tables: set[str] = set()\n    def __call__(self, node):\n        super().__call__(node)",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.bind_params",
+        "documentation": {}
+    },
+    {
+        "label": "ExtensionStatus",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "description": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "peekOfCode": "class ExtensionStatus:\n    \"\"\"Status of an extension.\"\"\"\n    is_installed: bool\n    is_available: bool\n    name: str\n    message: str\n    default_version: str | None\ndef reset_postgres_version_cache() -> None:\n    \"\"\"Reset the PostgreSQL version cache. Primarily used for testing.\"\"\"\n    global _POSTGRES_VERSION",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "documentation": {}
+    },
+    {
+        "label": "reset_postgres_version_cache",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "description": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "peekOfCode": "def reset_postgres_version_cache() -> None:\n    \"\"\"Reset the PostgreSQL version cache. Primarily used for testing.\"\"\"\n    global _POSTGRES_VERSION\n    _POSTGRES_VERSION = None\nasync def get_postgres_version(sql_driver: SqlDriver) -> int:\n    \"\"\"\n    Get the major PostgreSQL version as an integer.\n    Args:\n        sql_driver: An instance of SqlDriver to execute queries\n    Returns:",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "description": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n# Single global PostgreSQL version cache\n# TODO: If we support multiple connections in the future, this should be connection-specific\n_POSTGRES_VERSION = None\n@dataclass\nclass ExtensionStatus:\n    \"\"\"Status of an extension.\"\"\"\n    is_installed: bool\n    is_available: bool\n    name: str",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "documentation": {}
+    },
+    {
+        "label": "_POSTGRES_VERSION",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "description": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "peekOfCode": "_POSTGRES_VERSION = None\n@dataclass\nclass ExtensionStatus:\n    \"\"\"Status of an extension.\"\"\"\n    is_installed: bool\n    is_available: bool\n    name: str\n    message: str\n    default_version: str | None\ndef reset_postgres_version_cache() -> None:",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.extension_utils",
+        "documentation": {}
+    },
+    {
+        "label": "IndexDefinition",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.index",
+        "description": "postgres-mcp.src.postgres_mcp.sql.index",
+        "peekOfCode": "class IndexDefinition:\n    \"\"\"Immutable index configuration for hashing.\"\"\"\n    table: str\n    columns: tuple[str, ...]\n    using: str = \"btree\"\n    def to_dict(self) -> dict[str, Any]:\n        return {\n            \"table\": self.table,\n            \"columns\": list(self.columns),\n            \"using\": self.using,",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.index",
+        "documentation": {}
+    },
+    {
+        "label": "SafeSqlDriver",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "description": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "peekOfCode": "class SafeSqlDriver(SqlDriver):\n    \"\"\"A wrapper around any SqlDriver that only allows SELECT, ANALYZE, VACUUM, EXPLAIN SELECT, and\n    SHOW queries.\n    Uses pglast to parse and validate SQL statements before execution.\n    All other statement types (DDL, DML etc) are rejected.\n    Performs deep validation of the query tree to prevent unsafe operations.\n    \"\"\"\n    # Pattern to match pg_catalog schema qualification\n    PG_CATALOG_PATTERN = re.compile(r\"^pg_catalog\\.(.+)$\")\n    # Pattern to validate LIKE expressions - must either start with % or end with %, but not both",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "description": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass SafeSqlDriver(SqlDriver):\n    \"\"\"A wrapper around any SqlDriver that only allows SELECT, ANALYZE, VACUUM, EXPLAIN SELECT, and\n    SHOW queries.\n    Uses pglast to parse and validate SQL statements before execution.\n    All other statement types (DDL, DML etc) are rejected.\n    Performs deep validation of the query tree to prevent unsafe operations.\n    \"\"\"\n    # Pattern to match pg_catalog schema qualification\n    PG_CATALOG_PATTERN = re.compile(r\"^pg_catalog\\.(.+)$\")",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.safe_sql",
+        "documentation": {}
+    },
+    {
+        "label": "DbConnPool",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "description": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "peekOfCode": "class DbConnPool:\n    \"\"\"Database connection manager using psycopg's connection pool.\"\"\"\n    def __init__(self, connection_url: Optional[str] = None):\n        self.connection_url = connection_url\n        self.pool: AsyncConnectionPool | None = None\n        self._is_valid = False\n        self._last_error = None\n    async def pool_connect(self, connection_url: Optional[str] = None) -> AsyncConnectionPool:\n        \"\"\"Initialize connection pool with retry logic.\"\"\"\n        # If we already have a valid pool, return it",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "SqlDriver",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "description": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "peekOfCode": "class SqlDriver:\n    \"\"\"Adapter class that wraps a PostgreSQL connection with the interface expected by DTA.\"\"\"\n    @dataclass\n    class RowResult:\n        \"\"\"Simple class to match the Griptape RowResult interface.\"\"\"\n        cells: Dict[str, Any]\n    def __init__(\n        self,\n        conn: Any = None,\n        engine_url: str | None = None,",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "obfuscate_password",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "description": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "peekOfCode": "def obfuscate_password(text: str | None) -> str | None:\n    \"\"\"\n    Obfuscate password in any text containing connection information.\n    Works on connection URLs, error messages, and other strings.\n    \"\"\"\n    if text is None:\n        return None\n    if not text:\n        return text\n    # Try first as a proper URL",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "description": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef obfuscate_password(text: str | None) -> str | None:\n    \"\"\"\n    Obfuscate password in any text containing connection information.\n    Works on connection URLs, error messages, and other strings.\n    \"\"\"\n    if text is None:\n        return None\n    if not text:\n        return text",
+        "detail": "postgres-mcp.src.postgres_mcp.sql.sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "TopQueriesCalc",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "description": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "peekOfCode": "class TopQueriesCalc:\n    \"\"\"Tool for retrieving the slowest SQL queries.\"\"\"\n    def __init__(self, sql_driver: Union[SqlDriver, SafeSqlDriver]):\n        self.sql_driver = sql_driver\n    async def get_top_queries_by_time(self, limit: int = 10, sort_by: Literal[\"total\", \"mean\"] = \"mean\") -> str:\n        \"\"\"Reports the slowest SQL queries based on execution time.\n        Args:\n            limit: Number of slow queries to return\n            sort_by: Sort criteria - 'total' for total execution time or\n                'mean' for mean execution time per call (default)",
+        "detail": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "description": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nPG_STAT_STATEMENTS = \"pg_stat_statements\"\ninstall_pg_stat_statements_message = (\n    \"The pg_stat_statements extension is required to \"\n    \"report slow queries, but it is not currently \"\n    \"installed.\\n\\n\"\n    \"You can install it by running: \"\n    \"`CREATE EXTENSION pg_stat_statements;`\\n\\n\"\n    \"**What does it do?** It records statistics (like \"\n    \"execution time, number of calls, rows returned) for \"",
+        "detail": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "PG_STAT_STATEMENTS",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "description": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "peekOfCode": "PG_STAT_STATEMENTS = \"pg_stat_statements\"\ninstall_pg_stat_statements_message = (\n    \"The pg_stat_statements extension is required to \"\n    \"report slow queries, but it is not currently \"\n    \"installed.\\n\\n\"\n    \"You can install it by running: \"\n    \"`CREATE EXTENSION pg_stat_statements;`\\n\\n\"\n    \"**What does it do?** It records statistics (like \"\n    \"execution time, number of calls, rows returned) for \"\n    \"every query executed against the database.\\n\\n\"",
+        "detail": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "install_pg_stat_statements_message",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "description": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "peekOfCode": "install_pg_stat_statements_message = (\n    \"The pg_stat_statements extension is required to \"\n    \"report slow queries, but it is not currently \"\n    \"installed.\\n\\n\"\n    \"You can install it by running: \"\n    \"`CREATE EXTENSION pg_stat_statements;`\\n\\n\"\n    \"**What does it do?** It records statistics (like \"\n    \"execution time, number of calls, rows returned) for \"\n    \"every query executed against the database.\\n\\n\"\n    \"**Is it safe?** Installing 'pg_stat_statements' is \"",
+        "detail": "postgres-mcp.src.postgres_mcp.top_queries.top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorResult",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.artifacts",
+        "description": "postgres-mcp.src.postgres_mcp.artifacts",
+        "peekOfCode": "class ErrorResult:\n    \"\"\"Simple error result class.\"\"\"\n    def to_text(self) -> str:\n        return self.value\n    def __init__(self, message: str):\n        self.value = message\ndef calculate_improvement_multiple(base_cost: float, rec_cost: float) -> float:\n    \"\"\"Calculate the improvement multiple from this recommendation.\"\"\"\n    if base_cost <= 0.0:\n        # base_cost or rec_cost might be zero, but as they are floats, the might be",
+        "detail": "postgres-mcp.src.postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "PlanNode",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.artifacts",
+        "description": "postgres-mcp.src.postgres_mcp.artifacts",
+        "peekOfCode": "class PlanNode:\n    node_type: str\n    total_cost: float\n    startup_cost: float\n    plan_rows: int\n    plan_width: int\n    # Actual metrics from ANALYZE\n    actual_total_time: float | None = field(default=None)\n    actual_startup_time: float | None = field(default=None)\n    actual_rows: int | None = field(default=None)",
+        "detail": "postgres-mcp.src.postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "ExplainPlanArtifact",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.artifacts",
+        "description": "postgres-mcp.src.postgres_mcp.artifacts",
+        "peekOfCode": "class ExplainPlanArtifact:\n    value: str\n    plan_tree: PlanNode\n    planning_time: float | None = field(default=None)\n    execution_time: float | None = field(default=None)\n    def __init__(\n        self,\n        value: str,\n        plan_tree: PlanNode,\n        planning_time: float | None = None,",
+        "detail": "postgres-mcp.src.postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_improvement_multiple",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.artifacts",
+        "description": "postgres-mcp.src.postgres_mcp.artifacts",
+        "peekOfCode": "def calculate_improvement_multiple(base_cost: float, rec_cost: float) -> float:\n    \"\"\"Calculate the improvement multiple from this recommendation.\"\"\"\n    if base_cost <= 0.0:\n        # base_cost or rec_cost might be zero, but as they are floats, the might be\n        # represented as -0.0. That's why we compare to <= 0.0.\n        return 1.0\n    if rec_cost <= 0.0:\n        # If the recommendation cost is 0.0, we can't calculate the improvement multiple.\n        # Return INFINITE_IMPROVEMENT_MULTIPLIER to indicate infinite improvement.\n        return INFINITE_IMPROVEMENT_MULTIPLIER",
+        "detail": "postgres-mcp.src.postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "INFINITE_IMPROVEMENT_MULTIPLIER",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.artifacts",
+        "description": "postgres-mcp.src.postgres_mcp.artifacts",
+        "peekOfCode": "INFINITE_IMPROVEMENT_MULTIPLIER = 1000000.0\nclass ErrorResult:\n    \"\"\"Simple error result class.\"\"\"\n    def to_text(self) -> str:\n        return self.value\n    def __init__(self, message: str):\n        self.value = message\ndef calculate_improvement_multiple(base_cost: float, rec_cost: float) -> float:\n    \"\"\"Calculate the improvement multiple from this recommendation.\"\"\"\n    if base_cost <= 0.0:",
+        "detail": "postgres-mcp.src.postgres_mcp.artifacts",
+        "documentation": {}
+    },
+    {
+        "label": "AccessMode",
+        "kind": 6,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "class AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features\n# Global variables\ndb_connection = DbConnPool()\ncurrent_access_mode = AccessMode.UNRESTRICTED\nshutdown_in_progress = False\nasync def get_sql_driver() -> Union[SqlDriver, SafeSqlDriver]:\n    \"\"\"Get the appropriate SQL driver based on the current access mode.\"\"\"",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "format_text_response",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "def format_text_response(text: Any) -> ResponseType:\n    \"\"\"Format a text response.\"\"\"\n    return [types.TextContent(type=\"text\", text=str(text))]\ndef format_error_response(error: str) -> ResponseType:\n    \"\"\"Format an error response.\"\"\"\n    return format_text_response(f\"Error: {error}\")\n@mcp.tool(description=\"List all schemas in the database\")\nasync def list_schemas() -> ResponseType:\n    \"\"\"List all schemas in the database.\"\"\"\n    try:",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "format_error_response",
+        "kind": 2,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "def format_error_response(error: str) -> ResponseType:\n    \"\"\"Format an error response.\"\"\"\n    return format_text_response(f\"Error: {error}\")\n@mcp.tool(description=\"List all schemas in the database\")\nasync def list_schemas() -> ResponseType:\n    \"\"\"List all schemas in the database.\"\"\"\n    try:\n        sql_driver = await get_sql_driver()\n        rows = await sql_driver.execute_query(\n            \"\"\"",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "mcp",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "mcp = FastMCP(\"postgres-mcp\")\n# Constants\nPG_STAT_STATEMENTS = \"pg_stat_statements\"\nHYPOPG_EXTENSION = \"hypopg\"\nResponseType = List[types.TextContent | types.ImageContent | types.EmbeddedResource]\nlogger = logging.getLogger(__name__)\nclass AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "PG_STAT_STATEMENTS",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "PG_STAT_STATEMENTS = \"pg_stat_statements\"\nHYPOPG_EXTENSION = \"hypopg\"\nResponseType = List[types.TextContent | types.ImageContent | types.EmbeddedResource]\nlogger = logging.getLogger(__name__)\nclass AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features\n# Global variables\ndb_connection = DbConnPool()",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "HYPOPG_EXTENSION",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "HYPOPG_EXTENSION = \"hypopg\"\nResponseType = List[types.TextContent | types.ImageContent | types.EmbeddedResource]\nlogger = logging.getLogger(__name__)\nclass AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features\n# Global variables\ndb_connection = DbConnPool()\ncurrent_access_mode = AccessMode.UNRESTRICTED",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "ResponseType",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "ResponseType = List[types.TextContent | types.ImageContent | types.EmbeddedResource]\nlogger = logging.getLogger(__name__)\nclass AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features\n# Global variables\ndb_connection = DbConnPool()\ncurrent_access_mode = AccessMode.UNRESTRICTED\nshutdown_in_progress = False",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass AccessMode(str, Enum):\n    \"\"\"SQL access modes for the server.\"\"\"\n    UNRESTRICTED = \"unrestricted\"  # Unrestricted access\n    RESTRICTED = \"restricted\"  # Read-only with safety features\n# Global variables\ndb_connection = DbConnPool()\ncurrent_access_mode = AccessMode.UNRESTRICTED\nshutdown_in_progress = False\nasync def get_sql_driver() -> Union[SqlDriver, SafeSqlDriver]:",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "db_connection",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "db_connection = DbConnPool()\ncurrent_access_mode = AccessMode.UNRESTRICTED\nshutdown_in_progress = False\nasync def get_sql_driver() -> Union[SqlDriver, SafeSqlDriver]:\n    \"\"\"Get the appropriate SQL driver based on the current access mode.\"\"\"\n    base_driver = SqlDriver(conn=db_connection)\n    if current_access_mode == AccessMode.RESTRICTED:\n        logger.debug(\"Using SafeSqlDriver with restrictions (RESTRICTED mode)\")\n        return SafeSqlDriver(sql_driver=base_driver, timeout=30)  # 30 second timeout\n    else:",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "current_access_mode",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "current_access_mode = AccessMode.UNRESTRICTED\nshutdown_in_progress = False\nasync def get_sql_driver() -> Union[SqlDriver, SafeSqlDriver]:\n    \"\"\"Get the appropriate SQL driver based on the current access mode.\"\"\"\n    base_driver = SqlDriver(conn=db_connection)\n    if current_access_mode == AccessMode.RESTRICTED:\n        logger.debug(\"Using SafeSqlDriver with restrictions (RESTRICTED mode)\")\n        return SafeSqlDriver(sql_driver=base_driver, timeout=30)  # 30 second timeout\n    else:\n        logger.debug(\"Using unrestricted SqlDriver (UNRESTRICTED mode)\")",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "shutdown_in_progress",
+        "kind": 5,
+        "importPath": "postgres-mcp.src.postgres_mcp.server",
+        "description": "postgres-mcp.src.postgres_mcp.server",
+        "peekOfCode": "shutdown_in_progress = False\nasync def get_sql_driver() -> Union[SqlDriver, SafeSqlDriver]:\n    \"\"\"Get the appropriate SQL driver based on the current access mode.\"\"\"\n    base_driver = SqlDriver(conn=db_connection)\n    if current_access_mode == AccessMode.RESTRICTED:\n        logger.debug(\"Using SafeSqlDriver with restrictions (RESTRICTED mode)\")\n        return SafeSqlDriver(sql_driver=base_driver, timeout=30)  # 30 second timeout\n    else:\n        logger.debug(\"Using unrestricted SqlDriver (UNRESTRICTED mode)\")\n        return base_driver",
+        "detail": "postgres-mcp.src.postgres_mcp.server",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "description": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "peekOfCode": "def retry(max_attempts=3, delay=1):\n    \"\"\"Retry decorator with specified max attempts and delay between retries.\"\"\"\n    def decorator(func):\n        @wraps(func)\n        async def wrapper(*args, **kwargs):\n            last_exception = None\n            for attempt in range(max_attempts):\n                try:\n                    return await func(*args, **kwargs)\n                except AssertionError as e:",
+        "detail": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "description": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef retry(max_attempts=3, delay=1):\n    \"\"\"Retry decorator with specified max attempts and delay between retries.\"\"\"\n    def decorator(func):\n        @wraps(func)\n        async def wrapper(*args, **kwargs):\n            last_exception = None\n            for attempt in range(max_attempts):\n                try:\n                    return await func(*args, **kwargs)",
+        "detail": "postgres-mcp.tests.integration.dta.test_dta_calc_integration",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.integration.test_top_queries_integration",
+        "description": "postgres-mcp.tests.integration.test_top_queries_integration",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@pytest_asyncio.fixture\nasync def local_sql_driver(test_postgres_connection_string):\n    \"\"\"Create a SQL driver connected to a real PostgreSQL database.\"\"\"\n    connection_string, version = test_postgres_connection_string\n    logger.info(f\"Using connection string: {connection_string}\")\n    logger.info(f\"Using version: {version}\")\n    driver = SqlDriver(engine_url=connection_string)\n    driver.connect()  # This is not an async method, no await needed\n    try:",
+        "detail": "postgres-mcp.tests.integration.test_top_queries_integration",
+        "documentation": {}
+    },
+    {
+        "label": "local_sql_driver",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "description": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "peekOfCode": "def local_sql_driver(test_postgres_connection_string):\n    connection_string, version = test_postgres_connection_string\n    logger.info(f\"Using connection string: {connection_string}\")\n    logger.info(f\"Using version: {version}\")\n    return SqlDriver(engine_url=connection_string)\nasync def setup_test_tables(sql_driver):\n    pool_wrapper = sql_driver.connect()\n    conn_pool = await pool_wrapper.pool_connect()\n    async with conn_pool.connection() as conn:\n        # Drop existing tables if they exist",
+        "detail": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "description": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@pytest.fixture\ndef local_sql_driver(test_postgres_connection_string):\n    connection_string, version = test_postgres_connection_string\n    logger.info(f\"Using connection string: {connection_string}\")\n    logger.info(f\"Using version: {version}\")\n    return SqlDriver(engine_url=connection_string)\nasync def setup_test_tables(sql_driver):\n    pool_wrapper = sql_driver.connect()\n    conn_pool = await pool_wrapper.pool_connect()",
+        "detail": "postgres-mcp.tests.unit.database_health.test_database_health_tool",
+        "documentation": {}
+    },
+    {
+        "label": "MockCell",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.explain.test_explain_plan",
+        "description": "postgres-mcp.tests.unit.explain.test_explain_plan",
+        "peekOfCode": "class MockCell:\n    def __init__(self, data):\n        self.cells = data\n@pytest_asyncio.fixture\nasync def mock_sql_driver():\n    \"\"\"Create a mock SQL driver for testing.\"\"\"\n    driver = MagicMock()\n    driver.execute_query = AsyncMock()\n    return driver\n@pytest.mark.asyncio",
+        "detail": "postgres-mcp.tests.unit.explain.test_explain_plan",
+        "documentation": {}
+    },
+    {
+        "label": "local_sql_driver",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "description": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "peekOfCode": "def local_sql_driver(test_postgres_connection_string):\n    connection_string, version = test_postgres_connection_string\n    logger.info(f\"Using connection string: {connection_string}\")\n    logger.info(f\"Using version: {version}\")\n    return SqlDriver(engine_url=connection_string)\nasync def setup_test_tables(sql_driver):\n    pool_wrapper = sql_driver.connect()\n    conn_pool = await pool_wrapper.pool_connect()\n    async with conn_pool.connection() as conn:\n        # Drop existing tables if they exist",
+        "detail": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "description": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@pytest.fixture\ndef local_sql_driver(test_postgres_connection_string):\n    connection_string, version = test_postgres_connection_string\n    logger.info(f\"Using connection string: {connection_string}\")\n    logger.info(f\"Using version: {version}\")\n    return SqlDriver(engine_url=connection_string)\nasync def setup_test_tables(sql_driver):\n    pool_wrapper = sql_driver.connect()\n    conn_pool = await pool_wrapper.pool_connect()",
+        "detail": "postgres-mcp.tests.unit.explain.test_explain_plan_real_db",
+        "documentation": {}
+    },
+    {
+        "label": "MockCell",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.explain.test_server",
+        "description": "postgres-mcp.tests.unit.explain.test_server",
+        "peekOfCode": "class MockCell:\n    def __init__(self, data):\n        self.cells = data\n@pytest_asyncio.fixture\nasync def mock_db_connection():\n    \"\"\"Create a mock DB connection.\"\"\"\n    conn = MagicMock()\n    conn.pool_connect = AsyncMock()\n    conn.close = AsyncMock()\n    return conn",
+        "detail": "postgres-mcp.tests.unit.explain.test_server",
+        "documentation": {}
+    },
+    {
+        "label": "MockCell",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "description": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "peekOfCode": "class MockCell:\n    def __init__(self, data):\n        self.cells = data\n@pytest.mark.asyncio\nasync def test_explain_query_integration():\n    \"\"\"Test the entire explain_query tool end-to-end.\"\"\"\n    # Mock response with format_text_response\n    result_text = json.dumps({\"Plan\": {\"Node Type\": \"Seq Scan\"}})\n    mock_text_result = MagicMock()\n    mock_text_result.text = result_text",
+        "detail": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "documentation": {}
+    },
+    {
+        "label": "mock_explain_plan_tool",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "description": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "peekOfCode": "def mock_explain_plan_tool():\n    \"\"\"Create a mock ExplainPlanTool.\"\"\"\n    tool = MagicMock()\n    tool.explain = AsyncMock()\n    tool.explain_analyze = AsyncMock()\n    tool.explain_with_hypothetical_indexes = AsyncMock()\n    return tool\nclass MockCell:\n    def __init__(self, data):\n        self.cells = data",
+        "detail": "postgres-mcp.tests.unit.explain.test_server_integration",
+        "documentation": {}
+    },
+    {
+        "label": "MockCell",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "description": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "peekOfCode": "class MockCell:\n    def __init__(self, data: Dict[str, Any]):\n        self.cells = data\n# Using pytest-asyncio's fixture to run async tests\n@pytest_asyncio.fixture\nasync def async_sql_driver():\n    driver = MagicMock()\n    driver.execute_query = AsyncMock(return_value=[])\n    return driver\n@pytest_asyncio.fixture",
+        "detail": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "test_explain_plan_diff",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "description": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "peekOfCode": "def test_explain_plan_diff():\n    \"\"\"Test the explain plan diff functionality.\"\"\"\n    # Create a before plan with sequential scan\n    before_plan = {\n        \"Plan\": {\n            \"Node Type\": \"Aggregate\",\n            \"Strategy\": \"Plain\",\n            \"Startup Cost\": 300329.67,\n            \"Total Cost\": 300329.68,\n            \"Plan Rows\": 1,",
+        "detail": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "description": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "peekOfCode": "logger = getLogger(__name__)\nclass MockCell:\n    def __init__(self, data: Dict[str, Any]):\n        self.cells = data\n# Using pytest-asyncio's fixture to run async tests\n@pytest_asyncio.fixture\nasync def async_sql_driver():\n    driver = MagicMock()\n    driver.execute_query = AsyncMock(return_value=[])\n    return driver",
+        "detail": "postgres-mcp.tests.unit.index.test_dta_calc",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncContextManagerMock",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "description": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "peekOfCode": "class AsyncContextManagerMock(AsyncMock):\n    \"\"\"A better mock for async context managers\"\"\"\n    async def __aenter__(self):\n        return self.aenter\n    async def __aexit__(self, exc_type, exc_val, exc_tb):\n        pass\n@pytest.fixture\ndef mock_pool():\n    \"\"\"Create a mock for AsyncConnectionPool.\"\"\"\n    pool = MagicMock()",
+        "detail": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "documentation": {}
+    },
+    {
+        "label": "mock_pool",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "description": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "peekOfCode": "def mock_pool():\n    \"\"\"Create a mock for AsyncConnectionPool.\"\"\"\n    pool = MagicMock()\n    # Create cursor context manager\n    cursor = AsyncMock()\n    # Create connection context manager\n    connection = AsyncMock()\n    connection.cursor = MagicMock(return_value=AsyncContextManagerMock())\n    connection.cursor.return_value.aenter = cursor\n    # Setup connection manager",
+        "detail": "postgres-mcp.tests.unit.sql.test_db_conn_pool",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_none_or_empty",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_none_or_empty():\n    \"\"\"Test that None or empty strings are handled correctly.\"\"\"\n    assert obfuscate_password(\"\") == \"\"\n    assert obfuscate_password(None) is None\ndef test_obfuscate_postgresql_url():\n    \"\"\"Test obfuscation of regular PostgreSQL connection URLs.\"\"\"\n    # Standard URL\n    url = \"postgresql://user:secret@localhost:5432/mydatabase\"\n    result = obfuscate_password(url)\n    assert result is not None",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_postgresql_url",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_postgresql_url():\n    \"\"\"Test obfuscation of regular PostgreSQL connection URLs.\"\"\"\n    # Standard URL\n    url = \"postgresql://user:secret@localhost:5432/mydatabase\"\n    result = obfuscate_password(url)\n    assert result is not None\n    assert \"secret\" not in result\n    assert \"****\" in result\n    assert result == \"postgresql://user:****@localhost:5432/mydatabase\"\n    # URL with special characters in password",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_in_error_message",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_in_error_message():\n    \"\"\"Test obfuscation of URLs within error messages.\"\"\"\n    error_msg = (\n        \"Failed to connect: could not connect to server: Connection refused. Is the server \"\n        \"running on host 'localhost' (127.0.0.1) and accepting TCP/IP connections on port 5432? \"\n        \"connection string: postgresql://admin:topsecret@localhost:5432/mydb\"\n    )\n    obfuscated = obfuscate_password(error_msg)\n    assert obfuscated is not None\n    assert \"topsecret\" not in obfuscated",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_connection_params",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_connection_params():\n    \"\"\"Test obfuscation of connection parameters.\"\"\"\n    # Key=value format\n    conn_string = \"host=localhost port=5432 dbname=mydb user=admin password=secret123\"\n    obfuscated = obfuscate_password(conn_string)\n    assert obfuscated is not None\n    assert \"secret123\" not in obfuscated\n    assert \"password=****\" in obfuscated\n    # Connection in Python code with single quotes\n    code_snippet = \"\"\"conn = psycopg.connect(\"host=localhost dbname=mydb user=postgres password='my$3cret!'\")\"\"\"",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_multiple_passwords",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_multiple_passwords():\n    \"\"\"Test obfuscation of multiple passwords in the same string.\"\"\"\n    text = \"\"\"\n    Primary DB: postgresql://user1:password1@host1:5432/db1\n    Secondary DB: postgresql://user2:password2@host2:5432/db2\n    \"\"\"\n    obfuscated = obfuscate_password(text)\n    assert obfuscated is not None\n    assert \"password1\" not in obfuscated\n    assert \"password2\" not in obfuscated",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_no_sensitive_data",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_no_sensitive_data():\n    \"\"\"Test that strings without sensitive data are unchanged.\"\"\"\n    text = \"This is a normal string with no passwords.\"\n    assert obfuscate_password(text) == text\n    # URL without password\n    url = \"http://example.com/path\"\n    assert obfuscate_password(url) == url\ndef test_obfuscate_dsn_format():\n    \"\"\"Test obfuscation of DSN format passwords.\"\"\"\n    # Single quotes",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "test_obfuscate_dsn_format",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "description": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "peekOfCode": "def test_obfuscate_dsn_format():\n    \"\"\"Test obfuscation of DSN format passwords.\"\"\"\n    # Single quotes\n    dsn = \"host='localhost' user='postgres' password='supersecret' dbname='testdb'\"\n    obfuscated = obfuscate_password(dsn)\n    assert obfuscated is not None\n    assert \"supersecret\" not in obfuscated\n    assert \"password='****'\" in obfuscated\n    # Double quotes\n    dsn = 'host=\"localhost\" user=\"postgres\" password=\"supersecret\" dbname=\"testdb\"'",
+        "detail": "postgres-mcp.tests.unit.sql.test_obfuscate_password",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncContextManagerMock",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "description": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "peekOfCode": "class AsyncContextManagerMock(AsyncMock):\n    \"\"\"A better mock for async context managers\"\"\"\n    async def __aenter__(self):\n        return self.aenter\n    async def __aexit__(self, exc_type, exc_val, exc_tb):\n        pass\n@pytest.fixture\ndef mock_connection():\n    \"\"\"Create a mock for the database connection.\"\"\"\n    connection = MagicMock()",
+        "detail": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "mock_connection",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "description": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "peekOfCode": "def mock_connection():\n    \"\"\"Create a mock for the database connection.\"\"\"\n    connection = MagicMock()\n    cursor = AsyncContextManagerMock()\n    # Make the cursor behave like an async context manager\n    cursor.aenter = cursor\n    # Configure cursor context manager\n    cursor_cm = AsyncContextManagerMock()\n    cursor_cm.aenter = cursor\n    connection.cursor.return_value = cursor_cm",
+        "detail": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "mock_db_pool",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "description": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "peekOfCode": "def mock_db_pool():\n    \"\"\"Create a mock for DbConnPool with a mock connection.\"\"\"\n    # Create the pool\n    pool = MagicMock()\n    # Create connection that returns from async context manager\n    connection = AsyncContextManagerMock()\n    connection.aenter = connection\n    # Create cursor that returns from async context manager\n    cursor = AsyncContextManagerMock()\n    cursor.aenter = cursor",
+        "detail": "postgres-mcp.tests.unit.sql.test_sql_driver",
+        "documentation": {}
+    },
+    {
+        "label": "MockSqlRowResult",
+        "kind": 6,
+        "importPath": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "description": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "peekOfCode": "class MockSqlRowResult:\n    def __init__(self, cells):\n        self.cells = cells\n# Fixtures for different PostgreSQL versions\n@pytest.fixture\ndef mock_pg12_driver():\n    \"\"\"Create a mock for SqlDriver that simulates PostgreSQL 12.\"\"\"\n    driver = MagicMock(spec=SqlDriver)\n    # Set up the version mock directly on the mock driver\n    with patch.object(top_queries_module, \"get_postgres_version\", autospec=True) as mock_version:",
+        "detail": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "mock_pg12_driver",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "description": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "peekOfCode": "def mock_pg12_driver():\n    \"\"\"Create a mock for SqlDriver that simulates PostgreSQL 12.\"\"\"\n    driver = MagicMock(spec=SqlDriver)\n    # Set up the version mock directly on the mock driver\n    with patch.object(top_queries_module, \"get_postgres_version\", autospec=True) as mock_version:\n        mock_version.return_value = 12\n        # Create async mock for execute_query\n        mock_execute = AsyncMock()\n        # Configure the mock to return different results based on the query\n        async def side_effect(query, *args, **kwargs):",
+        "detail": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "mock_pg13_driver",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "description": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "peekOfCode": "def mock_pg13_driver():\n    \"\"\"Create a mock for SqlDriver that simulates PostgreSQL 13.\"\"\"\n    driver = MagicMock(spec=SqlDriver)\n    # Set up the version mock directly on the mock driver\n    with patch.object(top_queries_module, \"get_postgres_version\", autospec=True) as mock_version:\n        mock_version.return_value = 13\n        # Create async mock for execute_query\n        mock_execute = AsyncMock()\n        # Configure the mock to return different results based on the query\n        async def side_effect(query, *args, **kwargs):",
+        "detail": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "mock_extension_installed",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "description": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "peekOfCode": "def mock_extension_installed():\n    \"\"\"Mock check_extension to report extension is installed.\"\"\"\n    with patch.object(top_queries_module, \"check_extension\", autospec=True) as mock_check:\n        mock_check.return_value = ExtensionStatus(\n            is_installed=True,\n            is_available=True,\n            name=\"pg_stat_statements\",\n            message=\"Extension is installed\",\n            default_version=\"1.0\",\n        )",
+        "detail": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "mock_extension_not_installed",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "description": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "peekOfCode": "def mock_extension_not_installed():\n    \"\"\"Mock check_extension to report extension is not installed.\"\"\"\n    with patch.object(top_queries_module, \"check_extension\", autospec=True) as mock_check:\n        mock_check.return_value = ExtensionStatus(\n            is_installed=False,\n            is_available=True,\n            name=\"pg_stat_statements\",\n            message=\"Extension not installed\",\n            default_version=None,\n        )",
+        "detail": "postgres-mcp.tests.unit.top_queries.test_top_queries_calc",
+        "documentation": {}
+    },
+    {
+        "label": "mock_db_connection",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.unit.test_access_mode",
+        "description": "postgres-mcp.tests.unit.test_access_mode",
+        "peekOfCode": "def mock_db_connection():\n    \"\"\"Mock database connection pool.\"\"\"\n    conn = MagicMock(spec=DbConnPool)\n    conn.is_valid = True\n    return conn\n@pytest.mark.parametrize(\n    \"access_mode,expected_driver_type\",\n    [\n        (AccessMode.UNRESTRICTED, SqlDriver),\n        (AccessMode.RESTRICTED, SafeSqlDriver),",
+        "detail": "postgres-mcp.tests.unit.test_access_mode",
+        "documentation": {}
+    },
+    {
+        "label": "event_loop_policy",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.conftest",
+        "description": "postgres-mcp.tests.conftest",
+        "peekOfCode": "def event_loop_policy():\n    \"\"\"Create and return a custom event loop policy for tests.\"\"\"\n    return asyncio.DefaultEventLoopPolicy()\n@pytest.fixture(scope=\"class\", params=[\"postgres:15\", \"postgres:16\"])\ndef test_postgres_connection_string(request) -> Generator[tuple[str, str], None, None]:\n    yield from create_postgres_container(request.param)\n@pytest.fixture(autouse=True)\ndef reset_pg_version_cache():\n    \"\"\"Reset the PostgreSQL version cache before each test.\"\"\"\n    reset_postgres_version_cache()",
+        "detail": "postgres-mcp.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "test_postgres_connection_string",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.conftest",
+        "description": "postgres-mcp.tests.conftest",
+        "peekOfCode": "def test_postgres_connection_string(request) -> Generator[tuple[str, str], None, None]:\n    yield from create_postgres_container(request.param)\n@pytest.fixture(autouse=True)\ndef reset_pg_version_cache():\n    \"\"\"Reset the PostgreSQL version cache before each test.\"\"\"\n    reset_postgres_version_cache()\n    yield",
+        "detail": "postgres-mcp.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "reset_pg_version_cache",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.conftest",
+        "description": "postgres-mcp.tests.conftest",
+        "peekOfCode": "def reset_pg_version_cache():\n    \"\"\"Reset the PostgreSQL version cache before each test.\"\"\"\n    reset_postgres_version_cache()\n    yield",
+        "detail": "postgres-mcp.tests.conftest",
+        "documentation": {}
+    },
+    {
+        "label": "create_postgres_container",
+        "kind": 2,
+        "importPath": "postgres-mcp.tests.utils",
+        "description": "postgres-mcp.tests.utils",
+        "peekOfCode": "def create_postgres_container(version: str) -> Generator[Tuple[str, str], None, None]:\n    \"\"\"Create a PostgreSQL container of specified version and return its connection string.\"\"\"\n    try:\n        client = docker.from_env()\n        client.ping()\n    except (docker_errors.DockerException, ConnectionError):\n        pytest.skip(\"Docker is not available\")\n    # Extract PostgreSQL version number\n    pg_version = version.split(\":\")[1] if \":\" in version else version\n    # Define custom image name with HypoPG",
+        "detail": "postgres-mcp.tests.utils",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "postgres-mcp.tests.utils",
+        "description": "postgres-mcp.tests.utils",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef create_postgres_container(version: str) -> Generator[Tuple[str, str], None, None]:\n    \"\"\"Create a PostgreSQL container of specified version and return its connection string.\"\"\"\n    try:\n        client = docker.from_env()\n        client.ping()\n    except (docker_errors.DockerException, ConnectionError):\n        pytest.skip(\"Docker is not available\")\n    # Extract PostgreSQL version number\n    pg_version = version.split(\":\")[1] if \":\" in version else version",
+        "detail": "postgres-mcp.tests.utils",
+        "documentation": {}
+    }
+]
